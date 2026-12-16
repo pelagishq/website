@@ -1,9 +1,10 @@
-import { clsx, type ClassValue } from "clsx"
-import { twMerge } from "tailwind-merge"
-import type { Product } from "@/lib/types/Product";
-import type { TeamDetail } from "@/lib/types/Team";
+import {type ClassValue, clsx} from "clsx"
+import {twMerge} from "tailwind-merge"
+import type {Product} from "@/lib/types/Product";
+import type {TeamDetail} from "@/lib/types/Team";
 import * as Icons from "@/lib/icons";
-import { Metadata } from 'next';
+import {Metadata} from 'next';
+import projectsData from "../../projects.json";
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
@@ -36,12 +37,12 @@ const getContactEmail = () => {
 };
 
 const generateSiteMetadata = ({
-  title,
-  description,
-  url,
-  locale,
-  images = [],
-}: {
+                                title,
+                                description,
+                                url,
+                                locale,
+                                images = [],
+                              }: {
   title: string;
   description: string;
   url: string;
@@ -51,20 +52,20 @@ const generateSiteMetadata = ({
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: {canonical: url},
     openGraph: {
       title,
       description,
       url,
-      siteName: "Kutra Corporation",
+      siteName: "Pelagis Corporation",
       locale: locale === 'tr' ? 'tr_TR' : 'en_US',
       type: 'website',
       images,
     },
     twitter: {
       card: 'summary_large_image',
-      site: "@KutraCorporation",
-      creator: "@KutraCorporation",
+      site: "@pelagishq",
+      creator: "@pelagishq",
       title,
       description,
       images: images.map(img => img.url),
@@ -72,40 +73,30 @@ const generateSiteMetadata = ({
   };
 };
 
-const products: Product[] = [
-  {
-    id: "authenticator",
-    name: "Authenticator",
-    categories: ["Security", "Productivity"],
-    description: "Modern UI-Supported Authenticator App with advanced import/export and password protection.",
-    platforms: ["Android", "iOS", "macOS", "Linux", "Windows"],
-    links: [
-      {id: 1, name: "Github", link: "https://github.com/KutraCorporation/authenticator" }
-    ]
-  },
-  /*
-  {
-    id: "chain",
-    name: "Chain Browser",
-    categories: ["Web3"],
-    description: "Web2 + web3 based browser for the Web3 era, with built-in wallet and support for decentralized applications.",
-  },
-  {
-    id: "domains",
-    name: "Domains",
-    categories: ["Web3", "Domains"],
-    description: "Decentralized domain name registration service for the Web2 + Web3 era."
-  },*/
-].sort((a, b) => a.name.localeCompare(b.name));
+export async function getProducts(): Promise<Product[]> {
+  const data = projectsData as Product[];
+  return [...data].sort((a, b) => a.name.localeCompare(b.name));
+}
+
+let products: Product[] = [];
+
+try {
+  products = await getProducts();
+} catch (error) {
+  console.error("getProducts hata:", error);
+  throw error;
+}
 
 const teams: TeamDetail[] = [
   {
+    handle: 'mehmetalidsy',
     title: 'Mehmet Ali Durusoy',
     roleKey: 'ceo_dev',
     socialAccounts: [
-      { _type: "twitter", url: "mehmetalidsy" },
-      { _type: "linkedin", url: "mehmetalidsy" },
-      { _type: "github", url: "mehmetalidsy" }
+      {_type: "twitter", url: "mehmetalidsy"},
+      {_type: "linkedin", url: "mehmetalidsy"},
+      {_type: "github", url: "mehmetalidsy"},
+      {_type: "youtube", url: "mehmetalidsy"}
     ]
   }
 ];
@@ -114,7 +105,7 @@ function socialAccountUrl(_type: string, url: string, _title: string, iconClass?
   return Icons.socialAccountUrl(_type, url, _title, iconClass);
 }
 
-function sanitizeId(name: string){
+function sanitizeId(name: string) {
   return name
     .toLowerCase()
     .trim()

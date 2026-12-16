@@ -12,18 +12,17 @@ export async function GET() {
       x402Configured ? `- x402: pay-per-call API over HTTP 402 at ${baseUrl}api/x402/premium` : null,
     ].filter(Boolean).join('\n');
 
-    const robotsTxt = `# Kutra Corporation - Beyond Limits | Technology Ecosystem
+    const robotsTxt = `# Pelagis Corporation - Beyond Limits | Technology Ecosystem
 # https://llmstxt.org standard
 
-> Kutra is a technology ecosystem building modern solutions with AI, Web3 and cutting-edge technologies. Products include Authenticator (2FA app) and CertWallet (verifiable credentials on Sui Network).
+> Pelagis is a technology ecosystem building modern solutions with AI, Web3 and cutting-edge technologies. Products include Authenticator (2FA app) and CertWallet (verifiable credentials on Sui Network).
 
 ## Projects
 ${products.map((product) => `- [${product.name}](${baseUrl}en/projects/${product.id}): ${product.description}`).join('\n')}
 
 ## Company
-- [Overview](${baseUrl}en/about/overview): Learn about Kutra Corporation, our mission and roadmap
+- [Overview](${baseUrl}en/about/overview): Learn about Pelagis Corporation, our mission and roadmap
 - [Team](${baseUrl}en/about/team): Meet the team
-- [Contact](${baseUrl}en/about/contact): Get in touch
 - [Projects](${baseUrl}en/projects): Browse all projects
 - [Open Source](${baseUrl}en/projects/open-source-projects): Our open source repositories on GitHub
 

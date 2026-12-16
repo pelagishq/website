@@ -63,7 +63,7 @@ export default function Error({
             </Button>
           </Link>
 
-          <a href="mailto:support@kutra.co">
+          <a href="mailto:support@pelagishq.com">
             <Button variant="ghost" className="gap-2">
               <Mail className="w-4 h-4" aria-hidden />
               Contact

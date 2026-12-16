@@ -9,7 +9,7 @@ const PAGE_URL = `${getLocalizedUrl('en', 'projects')}/`;
 const combinedSchema = [
   {
     "@type": "ItemList",
-    "name": "Kutra Ecosystem Products",
+    "name": "Pelagis Ecosystem Products",
     "numberOfItems": products.length,
     "itemListElement": products.map((product, index) => ({
       "@type": "ListItem",
@@ -75,12 +75,12 @@ export default function Products() {
   return (
     <>
       <script
-        id="kutra-product-schema"
+        id="pelagishq-product-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(combinedSchema) }}
       />
       <script
-        id="kutra-projects-breadcrumb"
+        id="pelagishq-projects-breadcrumb"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: safeJsonLd(breadcrumbSchema([

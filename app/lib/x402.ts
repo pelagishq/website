@@ -41,6 +41,6 @@ export function getX402RouteConfig(description: string): RouteConfig {
     },
     description,
     mimeType: "application/json",
-    serviceName: "Kutra Corporation",
+    serviceName: "Pelagis Corporation",
   };
 }

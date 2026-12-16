@@ -1,0 +1,38 @@
+[
+  {
+    "id": "authenticator",
+    "name": "Authenticator",
+    "categories": [
+      "Security",
+      "Productivity"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "links": [
+      {
+        "id": 1,
+        "name": "Github",
+        "link": "https://github.com/pelagishq/authenticator"
+      }
+    ]
+  },
+  {
+    "id": "connect",
+    "name": "Connect",
+    "categories": [
+      "Productivity"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  }
+]

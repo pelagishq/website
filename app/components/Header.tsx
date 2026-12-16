@@ -107,13 +107,13 @@ export default memo(function Header() {
             <Link
               href="/"
               className="flex gap-2.5 items-center group shrink-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
-              aria-label="Kutra Home page"
+              aria-label="Pelagis Home page"
               translate="no"
             >
             <div className="relative w-9 h-9 md:w-10 md:h-10 overflow-hidden rounded-xl border border-white/10 shadow-lg group-hover:scale-110 transition-transform duration-300">
               <Img
                 src="/img/logo.webp"
-                altText="Kutra Corporation Logo"
+                altText="Pelagis Corporation Logo"
                 imgClass="w-full h-full object-cover"
                 priority={true}
                 width={48}
@@ -121,7 +121,7 @@ export default memo(function Header() {
               />
             </div>
             <span className="font-black text-xl md:text-2xl tracking-tighter text-white">
-              Kutra
+              Pelagis
             </span>
           </Link>
 

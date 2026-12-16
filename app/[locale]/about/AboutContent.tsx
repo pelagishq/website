@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { baseUrl } from "@/lib/utils";
-import { Book, ArrowRight, UsersRound, Mail } from "lucide-react";
+import { Book, ArrowRight, UsersRound } from "lucide-react";
 
 export default function AboutContent() {
     const t = useTranslations("about");
@@ -62,12 +62,11 @@ export default function AboutContent() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.6, duration: 0.6 }}
-                        className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 md:mt-28"
+                        className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-16 md:mt-28"
                     >
                         {[
                             { title: t('cards.overview.title'), href: baseUrl + "about/overview", icon: Book, desc: t('cards.overview.desc') },
                             { title: t('cards.team.title'), href: baseUrl + "about/team", icon: UsersRound, desc: t('cards.team.desc') },
-                            { title: t('cards.contact.title'), href: baseUrl + "about/contact", icon: Mail, desc: t('cards.contact.desc') },
                         ].map((item, i) => (
                             <a
                                 key={i}

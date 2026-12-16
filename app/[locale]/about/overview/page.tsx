@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
 
   const baseMetadata = generateSiteMetadata({
-    title: `${t("title")} - Kutra`,
+    title: `${t("title")} - Pelagis`,
     description: t("subtitle"),
     url: pageUrl,
     locale,
@@ -40,7 +40,7 @@ export default function OverviewPage() {
   return (
     <>
       <script
-        id="kutra-overview-breadcrumb"
+        id="pelagishq-overview-breadcrumb"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: safeJsonLd(breadcrumbSchema([

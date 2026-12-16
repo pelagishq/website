@@ -26,7 +26,7 @@ export default function Img({
     <>
       <Image
         src={src}
-        alt={altText ?? 'Kutra Image'}
+        alt={altText ?? 'Pelagis Image'}
         width={width ?? 128}
         height={height ?? 128}
         priority={priority}

@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
+import type {Metadata} from "next";
 import Hero from "@/components/Hero";
-import { getTranslations } from "next-intl/server";
+import {getTranslations} from "next-intl/server";
 import EcosystemSection from "@/components/EcosystemSection";
 import CommunitySection from "@/components/CommunitySection";
-import { products, baseUrl, getLangBaseUrl, teams, sanitizeId, getLocalizedUrl, generateSiteMetadata, safeJsonLd } from "@/lib/utils";
-import { i18n } from "@/i18n/i18n";
+import {baseUrl, generateSiteMetadata, getLangBaseUrl, getLocalizedUrl, products, safeJsonLd, teams} from "@/lib/utils";
+import {i18n} from "@/i18n/i18n";
 
 const combinedSchema = {
   "@context": "https://schema.org",
@@ -12,7 +12,7 @@ const combinedSchema = {
     {
       "@type": "Organization",
       "@id": `${baseUrl}/#organization`,
-      "name": "Kutra",
+      "name": "Pelagis",
       "url": baseUrl,
       "logo": {
         "@type": "ImageObject",
@@ -20,21 +20,21 @@ const combinedSchema = {
         "url": `${baseUrl}/img/logo.webp`,
       },
       "sameAs": [
-        "https://x.com/KutraCorporation",
-        "https://github.com/KutraCorporation",
-        "https://youtube.com/@KutraCorporation",
-        "https://www.linkedin.com/company/KutraCorporation"
+        "https://x.com/pelagishq",
+        "https://github.com/pelagishq",
+        "https://youtube.com/@pelagishq",
+        "https://www.linkedin.com/company/pelagishq"
       ],
       "employee": teams.map(member => ({
-        "@id": `${baseUrl}/#person-${sanitizeId(member.title)}`
+        "@id": `${baseUrl}/#person-${member.handle}`
       }))
     },
     {
       "@type": "WebSite",
       "@id": `${baseUrl}/#website`,
       "url": baseUrl,
-      "name": "Kutra Ecosystem",
-      "publisher": { "@id": `${baseUrl}/#organization` }
+      "name": "Pelagis Ecosystem",
+      "publisher": {"@id": `${baseUrl}/#organization`}
     }
   ]
 };
@@ -43,21 +43,21 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'hero' });
+export async function generateMetadata({params}: Props): Promise<Metadata> {
+  const {locale} = await params;
+  const t = await getTranslations({locale, namespace: 'hero'});
   const pageUrl = getLangBaseUrl(locale);
-  
+
   const languages = Object.fromEntries(
     i18n.locales.map((lang) => [lang, getLocalizedUrl(lang, "")])
   );
 
   const baseMetadata = generateSiteMetadata({
-    title: `${t('tagline')} - Kutra ${locale === "en" ? "" : locale.toUpperCase()}`,
+    title: `${t('tagline')} - Pelagis ${locale === "en" ? "" : locale.toUpperCase()}`,
     description: t('metaDescription'),
     url: pageUrl,
     locale,
-    images: [{ url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Kutra' }]
+    images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Pelagis'}]
   });
 
   return {
@@ -76,18 +76,18 @@ export default function Home() {
   return (
     <>
       <script
-        id="kutra-graph-schema"
+        id="pelagishq-graph-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: safeJsonLd(combinedSchema) }}
+        dangerouslySetInnerHTML={{__html: safeJsonLd(combinedSchema)}}
       />
       <div className="flex flex-col min-h-screen bg-[#0a0a0a]">
         <section className="relative flex items-center justify-center pt-32 pb-0 overflow-hidden hero-mesh">
           <div className="container relative z-10 px-6 text-center">
-            <Hero />
+            <Hero/>
           </div>
         </section>
-        <EcosystemSection products={products.slice(0, 8)} /> 
-        <CommunitySection />
+        <EcosystemSection products={products.slice(0, 8)}/>
+        <CommunitySection/>
       </div>
     </>
   );

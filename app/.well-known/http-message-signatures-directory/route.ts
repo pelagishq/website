@@ -7,8 +7,6 @@ import {
 
 declare const process: { env: Record<string, string | undefined> };
 
-export const runtime = 'edge';
-
 export async function GET(): Promise<Response> {
   const encodedKey = process.env.WEB_BOT_AUTH_PRIVATE_KEY;
   if (!encodedKey) {
@@ -25,7 +23,7 @@ export async function GET(): Promise<Response> {
   const jwks = { keys: [{ kty: pubJwk.kty, crv: pubJwk.crv, x: pubJwk.x }] };
   const body = JSON.stringify(jwks);
 
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://oceanwebturk.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://pelagishq.com';
   const host = new URL(baseUrl).hostname;
   const created = Math.floor(Date.now() / 1000);
   const expires = created + 60;

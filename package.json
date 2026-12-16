@@ -10,7 +10,9 @@
     "build:analyze": "ANALYZE=true next build",
     "start": "next start",
     "lint": "eslint",
-    "prepare": "is-ci || husky"
+    "prepare": "is-ci || husky",
+
+    "build:robots": "node --env-file=.env .\\scripts\\generate-robots-txt.mjs"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.15.1",
@@ -43,7 +45,7 @@
     "@next/bundle-analyzer": "^16.1.6",
     "@next/eslint-plugin-next": "^16.1.6",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^26.1.1",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "eslint": "^10.11.0",

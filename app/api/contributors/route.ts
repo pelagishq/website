@@ -11,7 +11,7 @@ export async function GET(request: NextRequest) {
     const safeRepoName = encodeURIComponent(repoName);
 
     try {
-        const response = await fetch(`https://api.github.com/repos/KutraCorporation/${safeRepoName}/contributors?per_page=100`, {
+        const response = await fetch(`https://api.github.com/repos/pelagishq/${safeRepoName}/contributors?per_page=100`, {
             headers: {
                 Accept: 'application/vnd.github.v3+json',
                 // Eğer isterseniz buraya GitHub Token ekleyerek rate limit'i artırabilirsiniz:

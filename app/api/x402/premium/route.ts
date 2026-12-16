@@ -10,7 +10,7 @@ const handler = async () => {
   return NextResponse.json({
     ok: true,
     data: {
-      title: "Kutra Premium Ecosystem Report",
+      title: "Pelagis Premium Ecosystem Report",
       generatedAt: new Date().toISOString(),
       items: [
         { id: "authenticator", name: "Authenticator", category: "Security" },
@@ -23,7 +23,7 @@ const handler = async () => {
 export const GET = isX402Configured()
   ? withX402(
       handler,
-      getX402RouteConfig("Kutra premium ecosystem report"),
+      getX402RouteConfig("Pelagis premium ecosystem report"),
       getX402Server(),
     )
   : async () =>
