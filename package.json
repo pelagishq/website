@@ -10,7 +10,9 @@
     "build:analyze": "ANALYZE=true next build",
     "start": "next start",
     "lint": "eslint",
-    "prepare": "is-ci || husky"
+    "prepare": "is-ci || husky",
+
+    "build:robots": "node --env-file=.env .\\scripts\\generate-robots-txt.mjs"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.15.1",

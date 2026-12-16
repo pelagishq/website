@@ -9,8 +9,8 @@ const intlMiddleware = createIntlMiddleware(routing);
 const allowedOrigins = new Set([
   'http://localhost:3000',
   'http://127.0.0.1:3000',
-  // 'https://apeironhq.com',
-  // 'https://www.apeironhq.com',
+  'https://pelagishq.com',
+  'https://www.pelagishq.com',
 ]);
 
 const corsOptions = {

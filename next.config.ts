@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.join(__dirname, "../.."),
   },
+  outputFileTracingRoot: __dirname,
   compress: true,
   typedRoutes: true,
   images: {
