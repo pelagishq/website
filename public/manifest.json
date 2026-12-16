@@ -1,0 +1,36 @@
+{
+  "name": "Pelagis Corporation",
+  "short_name": "Pelagis",
+  "description": "Pelagis, modern teknolojiler ve yapay zeka ile uçtan uca dijital çözümler sunan teknoloji ekosistemi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0EB1D4",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": [
+    "technology",
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "http://localhost:3000/img/logo.webp",
+      "sizes": "48x48",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "http://localhost:3000/img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "http://localhost:3000/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
