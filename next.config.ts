@@ -1,5 +1,4 @@
 import { NextConfig } from 'next';
-import path from 'path';
 import createNextIntlPlugin from 'next-intl/plugin';
 import createBundleAnalyzer from '@next/bundle-analyzer';
 import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare';
@@ -21,9 +20,6 @@ const withNextIntl = createNextIntlPlugin("./app/i18n/request.tsx");
 const nextConfig: NextConfig = {
   experimental: {
     webpackBuildWorker: true,
-  },
-  turbopack: {
-    root: path.join(__dirname, "../.."),
   },
   compress: true,
   typedRoutes: true,
