@@ -1,11 +1,11 @@
 {
   "hero": {
-    "headline": "Kutra",
+    "headline": "Pelagis",
     "tagline": "Sınırların Ötesinde",
-    "subhead": "Farklı diller, tek vizyon: Kutra'da genç zihinler geleceği birlikte kodluyor.",
-    "metaDescription": "Kutra; dünyanın dört bir yanından gelen genç zihinlerin güvenlik, yapay zeka ve Web3 alanında geleceği birlikte inşa ettiği global teknoloji ekosistemidir.",
+    "subhead": "Farklı diller, tek vizyon: Pelagis'te genç zihinler geleceği birlikte kodluyor.",
+    "metaDescription": "Pelagis; dünyanın dört bir yanından gelen genç zihinlerin güvenlik, yapay zeka ve Web3 alanında geleceği birlikte inşa ettiği global teknoloji ekosistemidir.",
     "ctaPrimary": "Ekosistemi Keşfet",
-    "ctaSecondary": "Kutra ID ile Başla"
+    "ctaSecondary": "Pelagis ID ile Başla"
   },
   "ecosystem": {
     "title": "Projeler",
@@ -17,7 +17,6 @@
     "company": "Şirket",
     "overview": "Genel Bakış",
     "team": "Takım",
-    "contact": "İletişim",
     "policies": "Politikalar",
     "products": "Projeler",
     "resources": "Kaynaklar",
@@ -25,11 +24,11 @@
     "termsOfService": "Kullanım Koşulları",
     "systemStatus": "Sistem Durumu",
     "support": "Destek",
-    "copyright": "Kutra Corporation. Tüm hakları saklıdır.",
+    "copyright": "Pelagis Corporation. Tüm hakları saklıdır.",
     "privacy": "Gizlilik",
     "terms": "Koşullar",
     "socialAria": "Sosyal medya",
-    "projbrandOn": "Kutra - {platform}"
+    "pelagisOn": "Pelagis - {platform}"
   },
   "header": {
     "products": "Projeler",
@@ -41,7 +40,7 @@
   "about": {
     "headline": "Derin Çözümler,",
     "highlight": "Sınırsız Teknoloji",
-    "subhead": "Kutra olarak dijital altyapının bir sonraki neslini inşa ediyoruz. Güvenli kimlik yönetiminden eksiksiz bulut hizmetlerine kadar platformumuz, dijital çağda başarılı olmanızı destekler.",
+    "subhead": "Pelagis olarak dijital altyapının bir sonraki neslini inşa ediyoruz. Güvenli kimlik yönetiminden eksiksiz bulut hizmetlerine kadar platformumuz, dijital çağda başarılı olmanızı destekler.",
     "ctaExplore": "Projeleri Keşfet",
     "cards": {
       "overview": {
@@ -51,10 +50,6 @@
       "team": {
         "title": "Takım",
         "desc": "Yetenekli ekibimizi ve uzmanlık alanlarını keşfedin."
-      },
-      "contact": {
-        "title": "İletişim",
-        "desc": "Bize ulaşın, işbirliği fırsatları hakkında konuşalım veya sorularınızı yanıtlayalım."
       },
       "policies": {
         "title": "Politikalar ve Sertifikalar",
@@ -82,7 +77,6 @@
     },
     "items": {
       "authenticator": {
-        "name": "Authenticator",
         "description": "Gelişmiş içe/dışa aktarma ve şifre korumasına sahip modern arayüzlü Authenticator uygulaması.",
         "details": [
           "Kesintisiz erişim için biyometrik kilit",
@@ -90,40 +84,12 @@
           "Sorunsuz kullanım için cihazlar arası eşleme ve senkronizasyon"
         ]
       },
-      "certwallet": {
-        "name": "CertWallet",
-        "description": "Sui Network üzerinde dijital kimlikler, diplomalar ve doğrulanabilir başarılar için güvenli kasa.",
+      "connect": {
+        "description": "Pelagis Connect cihazlar arası bağlantı uygulamasının kullanımına özgü koşullar aşağıda belirtilmiştir.",
         "details": [
-          "Blockchain tabanlı sertifika düzenleme ve doğrulama",
-          "Güvenilir taraflarla paylaşılabilir, doğrulanabilir kimlikler",
-          "Akademik ve profesyonel kayıtları kriptografik güvenlikle korur"
-        ]
-      },
-      "chain": {
-        "name": "Chain Browser",
-        "description": "Cüzdan entegrasyonu ve dApp erişimi ile modern döneme uygun Web2 + Web3 tarayıcısı.",
-        "details": [
-          "Yerleşik cüzdan ve adres yöneticisi",
-          "Optimizasyonlu Web3 tarayıcı deneyimi",
-          "Merkeziyetsiz uygulama keşfi ve erişimi"
-        ]
-      },
-      "domains": {
-        "name": "Domains",
-        "description": "Web2 + Web3 dönemi için merkeziyetsiz alan adı kayıt hizmeti.",
-        "details": [
-          ".id ve .kutra alan adları kaydı",
-          "DNS ve sahiplik yönetimini güvenli bir şekilde sağlama",
-          "Web3 kimliği ve cüzdanlarla entegrasyon"
-        ]
-      },
-      "Simay": {
-        "name": "Simay",
-        "description": "Verimlilik ve akıllı iş akışları için yapay zeka destekli kişisel asistan.",
-        "details": [
-          "Bağlama duyarlı görev asistanı",
-          "Doğal dil ile verimlilik araçları",
-          "Uygulamalar arası asistan iş akışları"
+          "Dosya transferi: Metin/URL paylaşımı ve ayrı veri kanalıyla (port 1717) dosya gönderimi/alımı, ilerleme takibi\n",
+          "Uzak giriş: Telefonu dokunmatik yüzey + klavye olarak kullanma, sunum kumandası",
+          "Aygıt işlemleri: Bul (ses/zil), ekran kilitleme, Wake On LAN / kapatma / yeniden başlatma"
         ]
       }
     }
@@ -131,52 +97,18 @@
   "team": {
     "heading": "Takım",
     "roles": {
-     "ceo_dev": "Geliştirici",
-     "dev_designer": "Geliştirici / Harita & Arayüz Tasarımcısı",
-     "modeler": "3D Modelci",
-     "animator": "Animasyon & Ses Efektleri",
-     "tester": "QA Test Sorumlusu",
-     "open_position": "3D Modelci (Açık Pozisyon)",
-     "join_us": "Aramıza Katıl"
-   }
-  },
-  "contactPage": {
-    "title": "İletişime Geçin",
-    "subtitle": "Sorularınız, geri bildirimleriniz veya iş ortaklığı teklifleriniz için bizimle iletişime geçin.",
-    "form": {
-      "name": "Ad Soyad",
-      "email": "E-posta Adresi",
-      "subject": "Konu",
-      "message": "Mesaj",
-      "placeholderName": "Mehmet Yılmaz",
-      "placeholderEmail": "mehmet@ornek.com",
-      "placeholderSubject": "Size nasıl yardımcı olabiliriz?",
-      "placeholderMessage": "Talebiniz hakkında daha fazla bilgi verin...",
-      "send": "Mesaj Gönder",
-      "sending": "Gönderiliyor...",
-      "success": "Teşekkürler! Mesajınız başarıyla gönderildi.",
-      "error": "Bir sorun oluştu. Lütfen tekrar deneyin."
-    },
-    "info": {
-      "title": "İletişim Bilgileri",
-      "subtitle": "Doğrudan bize ulaşın veya sosyal medya kanallarımızı takip edin.",
-      "email": {
-        "title": "E-posta",
-        "value": "info@kutra.co"
-      },
-      "location": {
-        "title": "Konum",
-        "value": "Antalya, Türkiye"
-      },
-      "hours": {
-        "title": "Çalışma Saatleri",
-        "value": "Pazartesi - Cuma, 09:00 - 18:00"
-      }
+      "ceo_dev": "Geliştirici",
+      "dev_designer": "Geliştirici / Harita & Arayüz Tasarımcısı",
+      "modeler": "3D Modelci",
+      "animator": "Animasyon & Ses Efektleri",
+      "tester": "QA Test Sorumlusu",
+      "open_position": "3D Modelci (Açık Pozisyon)",
+      "join_us": "Aramıza Katıl"
     }
   },
   "openSourcePage": {
     "title": "Açık Kaynak Projelerimiz",
-    "subtitle": "Kutra Corporation olarak geliştirdiğimiz açık kaynak kodlu projelere göz atın, detayları inceleyin ve katkıda bulunun.",
+    "subtitle": "Pelagis Corporation olarak geliştirdiğimiz açık kaynak kodlu projelere göz atın, detayları inceleyin ve katkıda bulunun.",
     "fetchError": "Repolar çekilirken bir hata oluştu.",
     "noProjects": "Henüz gösterilecek proje bulunamadı.",
     "noDescription": "Bu proje için henüz bir açıklama girilmemiş.",
@@ -205,10 +137,10 @@
   },
   "overviewPage": {
     "title": "Ekosistem Genel Bakış",
-    "subtitle": "Kutra'nın arkasındaki vizyonu, mimari ilkeleri ve yol haritasını keşfedin.",
+    "subtitle": "Pelagis'in arkasındaki vizyonu, mimari ilkeleri ve yol haritasını keşfedin.",
     "mission": {
       "title": "Misyonumuz",
-      "text": "Kutra olarak, güvenli, yüksek performanslı ve merkeziyetsiz bir dijital ekosistem inşa ediyoruz. Kimlik doğrulamadan kişisel yapay zeka asistanlarına kadar, bireylerin ve işletmelerin verileri üzerinde tam kontrol sahibi olarak dijital dünyada güvenle hareket etmelerini sağlayan yeni nesil altyapılar tasarlıyoruz."
+      "text": "Pelagis olarak, güvenli, yüksek performanslı ve merkeziyetsiz bir dijital ekosistem inşa ediyoruz. Kimlik doğrulamadan kişisel yapay zeka asistanlarına kadar, bireylerin ve işletmelerin verileri üzerinde tam kontrol sahibi olarak dijital dünyada güvenle hareket etmelerini sağlayan yeni nesil altyapılar tasarlıyoruz."
     },
     "pillars": {
       "title": "Temel Direkler",
@@ -238,7 +170,7 @@
       "title": "Ekosistem Yol Haritası",
       "p1": {
         "title": "Aşama 1: Güvenli Kimlik ve Kimlik Doğrulama",
-        "desc": "Bir güven protokolü oluşturmak için ProjBrand ID, Authenticator ve birleşik güvenlik katmanlarının sunulması."
+        "desc": "Bir güven protokolü oluşturmak için Pelagis ID, Authenticator ve birleşik güvenlik katmanlarının sunulması."
       },
       "p2": {
         "title": "Aşama 2: Merkeziyetsiz Web ve Doğrulama",
@@ -246,13 +178,13 @@
       },
       "p3": {
         "title": "Aşama 3: Yapay Zeka Yardımcıları ve Alan Adı Sistemleri",
-        "desc": "Simay yapay zeka asistanının entegrasyonu ve küresel adres çözümlemesi için Kutra merkeziyetsiz alan adlarının dağıtılması."
+        "desc": "Simay yapay zeka asistanının entegrasyonu ve küresel adres çözümlemesi için Pelagis merkeziyetsiz alan adlarının dağıtılması."
       }
     }
   },
   "community": {
     "title": "Topluluk",
-    "subtitle": "Kutra, dünyanın dört bir yanından gelen parlak genç zihinlerin birlikte inşa ettiği bir ekosistemdir.",
+    "subtitle": "Pelagis, dünyanın dört bir yanından gelen parlak genç zihinlerin birlikte inşa ettiği bir ekosistemdir.",
     "cards": {
       "global": {
         "title": "Global Topluluk",
@@ -272,12 +204,12 @@
   "privacyPage": {
     "title": "Gizlilik Politikası",
     "updated": "Son güncelleme: 21 Ağustos 2026",
-    "intro": "Kutra Corporation olarak gizliliğinize önem veriyoruz. Bu politika, ekosistemimizdeki ürün ve hizmetleri kullanırken hangi verileri topladığımızı, bu verileri nasıl kullandığımızı ve koruduğumuzu açıklar.",
+    "intro": "Pelagis Corporation olarak gizliliğinize önem veriyoruz. Bu politika, ekosistemimizdeki ürün ve hizmetleri kullanırken hangi verileri topladığımızı, bu verileri nasıl kullandığımızı ve koruduğumuzu açıklar.",
     "sections": [
       {
         "heading": "1. Topladığımız Veriler",
         "paragraphs": [
-          "Hesap bilgileri: Kutra ID oluşturduğunuzda e-posta adresiniz gibi temel iletişim bilgilerini toplarız.",
+          "Hesap bilgileri: Pelagis ID oluşturduğunuzda e-posta adresiniz gibi temel iletişim bilgilerini toplarız.",
           "Kullanım verileri: Hizmetlerimizi nasıl kullandığınıza dair anonimleştirilmiş istatistikler; performans ve hata analizi için teknik veriler.",
           "Cihaz bilgileri: Tarayıcı türü, işletim sistemi ve dil tercihleri gibi cihazınıza ait teknik bilgiler."
         ]
@@ -322,7 +254,7 @@
         "heading": "7. Haklarınız",
         "paragraphs": [
           "6698 sayılı KVKK ve GDPR kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz.",
-          "Taleplerinizi info@kutra.co adresine iletebilirsiniz; başvurularınız en kısa sürede yanıtlanır."
+          "Taleplerinizi info@pelagishq.com adresine iletebilirsiniz; başvurularınız en kısa sürede yanıtlanır."
         ]
       },
       {
@@ -338,24 +270,24 @@
         ]
       }
     ],
-    "contactNote": "Bu politika hakkında sorularınız için info@kutra.co adresinden bize ulaşabilirsiniz. Posta adresi: Antalya, Türkiye."
+    "contactNote": "Bu politika hakkında sorularınız için info@pelagishq.com adresinden bize ulaşabilirsiniz. Posta adresi: Antalya, Türkiye."
   },
   "termsPage": {
     "title": "Kullanım Koşulları",
     "updated": "Son güncelleme: 21 Ağustos 2026",
-    "intro": "Bu Kullanım Koşulları, Kutra Corporation tarafından sunulan web sitesi, uygulamalar ve ekosistem hizmetlerinin kullanımını düzenler. Hizmetlerimizi kullanarak bu koşulları kabul etmiş olursunuz.",
+    "intro": "Bu Kullanım Koşulları, Pelagis Corporation tarafından sunulan web sitesi, uygulamalar ve ekosistem hizmetlerinin kullanımını düzenler. Hizmetlerimizi kullanarak bu koşulları kabul etmiş olursunuz.",
     "sections": [
       {
         "heading": "1. Hizmetin Kapsamı",
         "paragraphs": [
-          "Kutra; güvenli kimlik yönetimi, Web3 kimlik bilgisi altyapısı, merkeziyetsiz alan adları, tarayıcı ve yapay zeka destekli asistan çözümleri içeren bir teknoloji ekosistemidir.",
+          "Pelagis; güvenli kimlik yönetimi, Web3 kimlik bilgisi altyapısı, merkeziyetsiz alan adları, tarayıcı ve yapay zeka destekli asistan çözümleri içeren bir teknoloji ekosistemidir.",
           "Hizmetler dünya genelinde erişime açıktır; belirli özelliklerin kullanılabilirliği ülkeye göre değişebilir."
         ]
       },
       {
         "heading": "2. Hesap ve Kimlik Yönetimi",
         "paragraphs": [
-          "Kutra ID hesabınızın güvenliğinden siz sorumlusunuz. Hesap bilgilerinizi üçüncü kişilerle paylaşmamalısınız.",
+          "Pelagis ID hesabınızın güvenliğinden siz sorumlusunuz. Hesap bilgilerinizi üçüncü kişilerle paylaşmamalısınız.",
           "Hesabınız üzerinden gerçekleştirilen işlemler sizin adınıza yapılmış sayılır."
         ]
       },
@@ -369,7 +301,7 @@
       {
         "heading": "4. Fikri Mülkiyet",
         "paragraphs": [
-          "Ekosistemdeki yazılımlar, markalar ve içerikler Kutra Corporation'a aittir veya lisanslanmıştır.",
+          "Ekosistemdeki yazılımlar, markalar ve içerikler Pelagis Corporation'a aittir veya lisanslanmıştır.",
           "Açık kaynak projelerimiz, ilgili depolarında belirtilen açık kaynak lisanslarına tabidir."
         ]
       },
@@ -377,14 +309,14 @@
         "heading": "5. Web3 ve Blokzincir Hizmetleri",
         "paragraphs": [
           "Blokzincir üzerinde gerçekleştirdiğiniz işlemler geri alınamaz. Özel anahtarlarınızın ve kurtarma ifadelerinizin güvenliğinden yalnızca siz sorumlusunuz.",
-          "Kutra, merkeziyetsiz ağlardaki işlem ücretlerinden veya üçüncü taraf protokollerin davranışından sorumlu tutulamaz."
+          "Pelagis, merkeziyetsiz ağlardaki işlem ücretlerinden veya üçüncü taraf protokollerin davranışından sorumlu tutulamaz."
         ]
       },
       {
         "heading": "6. Feragatname ve Sorumluluk Sınırlaması",
         "paragraphs": [
           "Hizmetler 'olduğu gibi' sunulur. Ticari elverişlilik veya belirli bir amaca uygunluk dahil açık ya da zımni hiçbir garanti verilmez.",
-          "Yasal olarak izin verilen en geniş kapsamda, Kutra hizmetlerin kullanımından doğan dolaylı, arızi veya özel zararlardan sorumlu tutulamaz."
+          "Yasal olarak izin verilen en geniş kapsamda, Pelagis hizmetlerin kullanımından doğan dolaylı, arızi veya özel zararlardan sorumlu tutulamaz."
         ]
       },
       {
@@ -403,28 +335,32 @@
       {
         "heading": "9. İletişim",
         "paragraphs": [
-          "Koşullarla ilgili sorularınız için info@kutra.co adresine yazabilirsiniz."
+          "Koşullarla ilgili sorularınız için info@pelagishq.com adresine yazabilirsiniz."
         ]
       }
     ],
-    "contactNote": "Kutra Corporation — Antalya, Türkiye. Bu koşulların güncellenmiş hâlleri yayımlandığı anda geçerli olur."
+    "contactNote": "Pelagis Corporation — Antalya, Türkiye. Bu koşulların güncellenmiş hâlleri yayımlandığı anda geçerli olur."
   },
   "productTerms": {
     "title": "Ürün Sözleşmeleri",
     "updated": "Son güncelleme: 21 Ağustos 2026",
     "backToProduct": "Ürüne Dön",
-    "generalNote": "Bu ürüne özel koşullar, genel Kutra Kullanım Koşulları ve Gizlilik Politikası'nın eki niteliğindedir. Çelişki hâlinde ürüne özel koşullar önceliklidir.",
-    "contactNote": "Bu sözleşmelerle ilgili sorularınız için info@kutra.co adresine yazabilirsiniz.",
+    "generalNote": "Bu ürüne özel koşullar, genel Pelagis Kullanım Koşulları ve Gizlilik Politikası'nın eki niteliğindedir. Çelişki hâlinde ürüne özel koşullar önceliklidir.",
+    "contactNote": "Bu sözleşmelerle ilgili sorularınız için info@pelagishq.com adresine yazabilirsiniz.",
     "generic": {
-      "intro": "Bu belge, söz konusu Kutra ürününün kullanımına ilişkin özel koşulları içerir.",
+      "intro": "Bu belge, söz konusu Pelagis ürününün kullanımına ilişkin özel koşulları içerir.",
       "sections": [
         {
           "heading": "Lisans",
-          "paragraphs": ["Ürün, kişisel ve ticari kullanım için devredilemez bir kullanım lisansıyla sunulur."]
+          "paragraphs": [
+            "Ürün, kişisel ve ticari kullanım için devredilemez bir kullanım lisansıyla sunulur."
+          ]
         },
         {
           "heading": "Veri İşleme",
-          "paragraphs": ["Verileriniz yalnızca hizmetin işleyişi için gereken kapsamda işlenir; ayrıntılar için genel Gizlilik Politikamıza bakınız."]
+          "paragraphs": [
+            "Verileriniz yalnızca hizmetin işleyişi için gereken kapsamda işlenir; ayrıntılar için genel Gizlilik Politikamıza bakınız."
+          ]
         }
       ]
     },
@@ -436,20 +372,20 @@
             "heading": "Yedekleme ve Kurtarma",
             "paragraphs": [
               "Şifreli yedekleme ve geri yükleme özelliğini kullanmak için güçlü bir yedekleme parolası belirlemeniz gerekir. Parolanızı unutmanız hâlinde yedeklerinize erişilemez.",
-              "Kurtarma verilerinizin güvenliğinden yalnızca siz sorumlusunuz; parola kaybından doğan doğrulama kodu kayıplarında Kutra sorumlu tutulamaz."
+              "Kurtarma verilerinizin güvenliğinden yalnızca siz sorumlusunuz; parola kaybından doğan doğrulama kodu kayıplarında Pelagis sorumlu tutulamaz."
             ]
           },
           {
             "heading": "Veri İşleme ve Sıfır Bilgi",
             "paragraphs": [
               "Doğrulama tokenlarınız varsayılan olarak yalnızca cihazınızda saklanır ve sunucularımıza gönderilmez.",
-              "Cihazlar arası eşleme açıksa verileriniz uçtan uca şifrelenerek aktarılır; Kutra içeriklerini okuyamaz."
+              "Cihazlar arası eşleme açıksa verileriniz uçtan uca şifrelenerek aktarılır; Pelagis içeriklerini okuyamaz."
             ]
           },
           {
             "heading": "Sorumluluk Sınırlaması",
             "paragraphs": [
-              "Cihaz saatinizin yanlış olması veya cihaz kaybı gibi durumlarda doğrulama kodlarının zamanında üretilememesinden doğan zararlardan Kutra sorumlu değildir."
+              "Cihaz saatinizin yanlış olması veya cihaz kaybı gibi durumlarda doğrulama kodlarının zamanında üretilememesinden doğan zararlardan Pelagis sorumlu değildir."
             ]
           }
         ]
@@ -466,7 +402,7 @@
           {
             "heading": "Özel Anahtar Güvenliği",
             "paragraphs": [
-              "Cüzdan özel anahtarlarınızın ve kurtarma ifadelerinizin güvenliği tamamen size aittir; Kutra bu bilgilere asla erişemez ve saklamaz.",
+              "Cüzdan özel anahtarlarınızın ve kurtarma ifadelerinizin güvenliği tamamen size aittir; Pelagis bu bilgilere asla erişemez ve saklamaz.",
               "Anahtar kaybı hâlinde zincir üzerindeki kimlik bilgilerinize erişim kalıcı olarak kaybedilebilir."
             ]
           },
@@ -479,7 +415,7 @@
           {
             "heading": "Ağ Ücretleri",
             "paragraphs": [
-              "Sui Network gibi blokzincirlerde gerçekleştirilen işlemlerin ağ ücretleri üçüncü taraf ağlar tarafından belirlenir; Kutra bu ücretleri kontrol etmez."
+              "Sui Network gibi blokzincirlerde gerçekleştirilen işlemlerin ağ ücretleri üçüncü taraf ağlar tarafından belirlenir; Pelagis bu ücretleri kontrol etmez."
             ]
           }
         ]
@@ -496,7 +432,7 @@
           {
             "heading": "dApp Erişimi",
             "paragraphs": [
-              "Merkeziyetsiz uygulamalar (dApp) üçüncü taraflarca geliştirilir; bu uygulamaların içeriği, güvenliği ve işleyişinden Kutra sorumlu değildir.",
+              "Merkeziyetsiz uygulamalar (dApp) üçüncü taraflarca geliştirilir; bu uygulamaların içeriği, güvenliği ve işleyişinden Pelagis sorumlu değildir.",
               "Bir dApp'e cüzdan bağlantısı vermeden önce içeriğini değerlendirmek sizin sorumluluğunuzdadır."
             ]
           },
@@ -509,7 +445,7 @@
         ]
       },
       "domains": {
-        "intro": "Kutra merkeziyetsiz alan adı kayıt hizmetinin (.id, .kutra) kullanımına özgü koşullar aşağıda belirtilmiştir.",
+        "intro": "Pelagis merkeziyetsiz alan adı kayıt hizmetinin (.id, .pelagis) kullanımına özgü koşullar aşağıda belirtilmiştir.",
         "sections": [
           {
             "heading": "Alan Adı Kaydı",
