@@ -12,7 +12,7 @@ const combinedSchema = {
     {
       "@type": "Organization",
       "@id": `${baseUrl}/#organization`,
-      "name": "Kutra",
+      "name": "Pelagis",
       "url": baseUrl,
       "logo": {
         "@type": "ImageObject",
@@ -20,10 +20,10 @@ const combinedSchema = {
         "url": `${baseUrl}/img/logo.webp`,
       },
       "sameAs": [
-        "https://x.com/KutraCorporation",
-        "https://github.com/KutraCorporation",
-        "https://youtube.com/@KutraCorporation",
-        "https://www.linkedin.com/company/KutraCorporation"
+        "https://x.com/pelagishq",
+        "https://github.com/pelagishq",
+        "https://youtube.com/@pelagishq",
+        "https://www.linkedin.com/company/pelagishq"
       ],
       "employee": teams.map(member => ({
         "@id": `${baseUrl}/#person-${member.handle}`
@@ -33,7 +33,7 @@ const combinedSchema = {
       "@type": "WebSite",
       "@id": `${baseUrl}/#website`,
       "url": baseUrl,
-      "name": "Kutra Ecosystem",
+      "name": "Pelagis Ecosystem",
       "publisher": {"@id": `${baseUrl}/#organization`}
     }
   ]
@@ -53,11 +53,11 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   );
 
   const baseMetadata = generateSiteMetadata({
-    title: `${t('tagline')} - Kutra ${locale === "en" ? "" : locale.toUpperCase()}`,
+    title: `${t('tagline')} - Pelagis ${locale === "en" ? "" : locale.toUpperCase()}`,
     description: t('metaDescription'),
     url: pageUrl,
     locale,
-    images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Kutra'}]
+    images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Pelagis'}]
   });
 
   return {
@@ -76,7 +76,7 @@ export default function Home() {
   return (
     <>
       <script
-        id="kutra-graph-schema"
+        id="pelagishq-graph-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{__html: safeJsonLd(combinedSchema)}}
       />

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     );
 
     const baseMetadata = generateSiteMetadata({
-        title: `${t("title")} - Kutra`,
+        title: `${t("title")} - Pelagis`,
         description: t("subtitle"),
         url: pageUrl,
         locale,
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export async function getRepositories(errorMessage: string) {
-    const url = `https://api.github.com/orgs/KutraCorporation/repos?sort=updated&per_direction=desc`;
+    const url = `https://api.github.com/orgs/pelagishq/repos?sort=updated&per_direction=desc`;
 
     const headers = {
         Accept: 'application/vnd.github.v3+json',
@@ -70,7 +70,7 @@ export default async function OpenSourceProjects({ params }: Props) {
     return (
         <>
             <script
-                id="kutra-opensource-breadcrumb"
+                id="pelagishq-opensource-breadcrumb"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{
                     __html: safeJsonLd(breadcrumbSchema([

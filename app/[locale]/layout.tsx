@@ -52,12 +52,12 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   return {
     metadataBase: new URL(baseUrl),
     title: {
-      default: `Kutra ${upperLocale}`,
-      template: `%s | Kutra ${upperLocale}`,
+      default: `Pelagis ${upperLocale}`,
+      template: `%s | Pelagis ${upperLocale}`,
     },
-    description: "Kutra, modern teknolojiler ve yapay zeka ile uçtan uca dijital çözümler sunar.",
-    applicationName: "Kutra",
-    manifest: "/manifest.webmanifest",
+    description: "Pelagis, modern teknolojiler ve yapay zeka ile uçtan uca dijital çözümler sunar.",
+    applicationName: "Pelagis",
+    manifest: "/manifest.json",
     robots: {
       index: true,
       follow: true,
@@ -74,9 +74,9 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
       apple: baseUrl + 'img/logo.webp',
       shortcut: baseUrl + 'img/logo.webp',
     },
-    authors: [{name: "Kutra Corporation", url: `${baseUrl}humans.txt`}],
-    creator: "Kutra Corporation",
-    publisher: "Kutra Corporation",
+    authors: [{name: "Pelagis Corporation", url: `${baseUrl}humans.txt`}],
+    creator: "Pelagis Corporation",
+    publisher: "Pelagis Corporation",
     pinterest: {richPin: true},
     formatDetection: {telephone: false, address: false, email: false},
     alternates: {
@@ -84,20 +84,20 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
     },
     openGraph: {
       type: 'website',
-      siteName: 'Kutra Corporation',
+      siteName: 'Pelagis Corporation',
       locale: locale === 'tr' ? 'tr_TR' : 'en_US',
       url: canonicalUrl,
-      images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Kutra Corporation'}],
+      images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Pelagis Corporation'}],
     },
     twitter: {
       card: 'summary_large_image',
-      site: '@KutraCorporation',
-      creator: '@KutraCorporation',
+      site: '@pelagishq',
+      creator: '@pelagishq',
       images: [`${baseUrl}img/hero-bg.png`],
     },
     appleWebApp: {
       capable: true,
-      title: "Kutra Ecosystem",
+      title: "Pelagis Ecosystem",
       statusBarStyle: "black-translucent",
     },
     other: {

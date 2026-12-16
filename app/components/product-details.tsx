@@ -20,7 +20,7 @@ export function ProductDetailContent({product}: ProductDetailContentProps) {
   const messages = useMessages();
   const langBaseUrl = getLangBaseUrl(locale);
 
-  const productName = t("name");
+  const productName = product.name;
   const productDescription = t("description");
   const details = (
     messages as {

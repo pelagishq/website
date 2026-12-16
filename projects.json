@@ -6,7 +6,6 @@
       "Security",
       "Productivity"
     ],
-    "description": "Modern UI-Supported Authenticator App with advanced import/export and password protection.",
     "platforms": [
       "Android",
       "iOS",
@@ -18,8 +17,22 @@
       {
         "id": 1,
         "name": "Github",
-        "link": "https://github.com/KutraCorporation/authenticator"
+        "link": "https://github.com/pelagishq/authenticator"
       }
+    ]
+  },
+  {
+    "id": "connect",
+    "name": "Connect",
+    "categories": [
+      "Productivity"
+    ],
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux",
+      "Windows"
     ]
   }
 ]

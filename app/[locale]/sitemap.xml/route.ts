@@ -33,7 +33,6 @@ export async function GET(request: Request, {params}: { params: { locale: string
     {path: '/projects/open-source-projects', changefreq: 'weekly', priority: '0.8'},
     {path: '/about', changefreq: 'monthly', priority: '0.8'},
     {path: '/about/overview', changefreq: 'monthly', priority: '0.7'},
-    {path: '/about/contact', changefreq: 'monthly', priority: '0.7'},
     {path: '/about/team', changefreq: 'monthly', priority: '0.6'},
     ...projectUrls,
   ];
@@ -65,7 +64,7 @@ ${xDefault}
     <priority>1.0</priority>
     <image:image>
       <image:loc>${escapeXml(baseUrl + 'img/logo.webp')}</image:loc>
-      <image:title>Kutra Corporation Logo</image:title>
+      <image:title>Pelagis Corporation Logo</image:title>
     </image:image>
   </url>
 ${urlEntries}

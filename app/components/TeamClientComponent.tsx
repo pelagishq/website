@@ -33,7 +33,7 @@ export default function TeamClientComponent({teams}: TeamProps) {
   return (
     <>
       <script
-        id="kutra-graph-schema"
+        id="pelagishq-graph-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{__html: JSON.stringify(teamSchemaData).replace(/</g, '\\u003c')}}
       />
