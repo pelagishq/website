@@ -1,5 +1,4 @@
-import {NextConfig} from 'next';
-import path from 'path';
+import { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 import createBundleAnalyzer from '@next/bundle-analyzer';
 import {initOpenNextCloudflareForDev} from '@opennextjs/cloudflare';
@@ -23,10 +22,6 @@ const nextConfig: NextConfig = {
   experimental: {
     webpackBuildWorker: true,
   },
-  turbopack: {
-    root: path.join(__dirname, "../.."),
-  },
-  outputFileTracingRoot: __dirname,
   compress: true,
   typedRoutes: true,
   images: {
