@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for your interest in improving the Kutra Website. Contributions
+Thank you for your interest in improving the Pelagis Website. Contributions
 including bug reports, documentation improvements, and code changes are welcome.
 
 ## Before You Start
@@ -16,7 +16,7 @@ including bug reports, documentation improvements, and code changes are welcome.
 2. Clone the repository and install dependencies:
 
    ```sh
-   git clone https://github.com/KutraCorporation/website.git
+   git clone https://github.com/pelagishq/website.git
    cd website
    npm ci
    ```

@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-We are committed to making participation in the Kutra Website project a
+We are committed to making participation in the Pelagis Website project a
 respectful, welcoming, and harassment-free experience for everyone.
 
 ## Expected Behavior
@@ -40,4 +40,4 @@ well-being of the community.
 ## Attribution
 
 This policy is informed by common open-source community standards and is
-maintained for the Kutra Website project.
+maintained for the Pelagis Website project.
