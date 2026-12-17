@@ -11,7 +11,17 @@ import { i18n } from "../i18n/i18n";
 import { usePathname, useRouter } from "../i18n/i18n";
 import type { Locale } from "../i18n/i18n";
 
-const localeLabels: Record<string, string> = { tr: "Türkçe", en: "English" };
+const localeLabels: Record<string, string> = {
+  tr: "Türkçe",
+  en: "English",
+  de: "Deutsch",
+  fr: "Français",
+  es: "Español",
+  it: "Italiano",
+  pt: "Português",
+  nl: "Nederlands",
+  ru: "Русский",
+};
 
 export default memo(function Header() {
   const [open, setOpen] = useState(false);
@@ -255,10 +265,10 @@ export default memo(function Header() {
             </button>
             <div
               className={`overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-                langOpen ? "max-h-40 opacity-100" : "max-h-0 opacity-0"
+                langOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
               }`}
             >
-              <div className="flex gap-3 px-3 pt-3 pb-1">
+              <div className="flex flex-wrap gap-2 px-3 pt-3 pb-1">
                 {i18n.locales.map((l) => (
                   <button
                     key={l}

@@ -6,7 +6,8 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import {ThemeProvider} from "@/components/theme-provider";
 import LocaleProvider from "@/components/LocaleProvider";
-import {baseUrl} from "@/lib/utils";
+import {baseUrl, getOgLocale} from "@/lib/utils";
+import type {Locale} from "@/i18n/i18n";
 
 const inter = Inter({subsets: ['latin'], variable: '--font-inter'});
 
@@ -85,7 +86,7 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
     openGraph: {
       type: 'website',
       siteName: 'Pelagis Corporation',
-      locale: locale === 'tr' ? 'tr_TR' : 'en_US',
+      locale: getOgLocale(locale),
       url: canonicalUrl,
       images: [{url: `${baseUrl}img/hero-bg.png`, width: 1200, height: 630, alt: 'Pelagis Corporation'}],
     },
@@ -115,7 +116,7 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const {locale} = await params;
-  const currentLocale = locale as 'en' | 'tr';
+  const currentLocale = locale as Locale;
 
   return (
     <html lang={currentLocale} prefix="og: https://ogp.me/ns#"

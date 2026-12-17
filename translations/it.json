@@ -1,0 +1,528 @@
+{
+  "hero": {
+    "headline": "Pelagis",
+    "tagline": "Oltre i confini",
+    "subhead": "Molte lingue, un'unica visione: giovani menti in Pelagis costruiscono insieme il futuro.",
+    "metaDescription": "Pelagis è un ecosistema tecnologico globale in cui giovani talenti di tutto il mondo costruiscono insieme il futuro tra sicurezza, IA e Web3.",
+    "ctaPrimary": "Esplora l'ecosistema",
+    "ctaSecondary": "Inizia con Pelagis ID"
+  },
+  "ecosystem": {
+    "title": "Progetti",
+    "description": "Esplora le applicazioni del nostro ecosistema progettate per sicurezza, efficienza e Web3.",
+    "viewAll": "Vedi tutti i progetti"
+  },
+  "footer": {
+    "tagline": "Oltre i confini",
+    "company": "Azienda",
+    "overview": "Panoramica",
+    "team": "Team",
+    "policies": "Politiche",
+    "products": "Progetti",
+    "resources": "Risorse",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfService": "Termini di servizio",
+    "systemStatus": "Stato del sistema",
+    "support": "Supporto",
+    "copyright": "Pelagis Corporation. Tutti i diritti riservati.",
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "socialAria": "Social media",
+    "pelagisOn": "Pelagis - {platform}"
+  },
+  "header": {
+    "products": "Progetti",
+    "changeLanguage": "Cambia lingua",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "mobileNav": "Navigazione mobile"
+  },
+  "about": {
+    "headline": "Soluzioni profonde,",
+    "highlight": "Tecnologia senza limiti",
+    "subhead": "In Pelagis costruiamo la prossima generazione di infrastruttura digitale. Dalla gestione sicura dell'identità ai servizi cloud completi, la nostra piattaforma ti dà forza nell'era digitale.",
+    "ctaExplore": "Esplora i progetti",
+    "cards": {
+      "overview": {
+        "title": "Panoramica",
+        "desc": "Uno sguardo approfondito alla nostra visione, ai principi architetturali e alla roadmap dell'ecosistema."
+      },
+      "team": {
+        "title": "Team",
+        "desc": "Scopri il nostro talentuoso team e le sue aree di competenza."
+      },
+      "policies": {
+        "title": "Politiche e certificazioni",
+        "desc": "Leggi i nostri impegni sulla sicurezza, le informative sulla privacy e le certificazioni."
+      }
+    }
+  },
+  "products": {
+    "title": "Progetti",
+    "subtitle": "Esplora le applicazioni del nostro ecosistema progettate per sicurezza, efficienza e Web3.",
+    "detailsHeading": "Dettagli prodotto",
+    "linksHeading": "Link correlati",
+    "contributors": "Collaboratori",
+    "contributors_uba_text": "Contributi effettuati ",
+    "download": "Scarica",
+    "viewTerms": "Accordi prodotto",
+    "categories": {
+      "Security": "Sicurezza",
+      "Productivity": "Produttività",
+      "Web3": "Web3",
+      "Education": "Istruzione",
+      "Domains": "Domini",
+      "AI": "IA",
+      "Personal Assistant": "Assistente personale"
+    },
+    "items": {
+      "authenticator": {
+        "name": "Authenticator",
+        "description": "App Authenticator dall'interfaccia moderna con importazione/esportazione avanzata e protezione tramite password.",
+        "details": [
+          "Blocco biometrico per un accesso immediato",
+          "Backup e ripristino crittografati per un recupero sicuro",
+          "Abbinamento e sincronizzazione tra dispositivi"
+        ]
+      },
+      "certwallet": {
+        "name": "CertWallet",
+        "description": "Un caveau sicuro su Sui Network per identità digitali, diplomi e credenziali verificabili.",
+        "details": [
+          "Emissione e verifica di certificati su blockchain",
+          "Identità verificabili condivisibili con terze parti fidate",
+          "Protegge titoli accademici e professionali con sicurezza crittografica"
+        ]
+      },
+      "chain": {
+        "name": "Chain Browser",
+        "description": "Un browser Web2 + Web3 per l'era moderna, con portafoglio integrato e accesso alle dApp.",
+        "details": [
+          "Portafoglio e gestore indirizzi integrati",
+          "Esperienza di navigazione Web3 ottimizzata",
+          "Scoperta e accesso alle applicazioni decentralizzate"
+        ]
+      },
+      "domains": {
+        "name": "Domains",
+        "description": "Servizio di registrazione di domini decentralizzati per l'era Web2 + Web3.",
+        "details": [
+          "Registrazione di domini .id e .pelagis",
+          "Gestione sicura di DNS e proprietà",
+          "Integrazione con identità e portafogli Web3"
+        ]
+      },
+      "Simay": {
+        "name": "Simay",
+        "description": "Assistente personale basato su IA per produttività e flussi di lavoro intelligenti.",
+        "details": [
+          "Assistente alle attività sensibile al contesto",
+          "Strumenti di produttività tramite linguaggio naturale",
+          "Flussi di lavoro tra applicazioni"
+        ]
+      }
+    }
+  },
+  "team": {
+    "heading": "Team",
+    "roles": {
+      "ceo_dev": "Sviluppatore",
+      "dev_designer": "Sviluppatore / Designer Mappe & UI",
+      "modeler": "Modellatore 3D",
+      "animator": "Animazione & Effetti Sonori",
+      "tester": "Tester QA",
+      "open_position": "Modellatore 3D (Posizione aperta)",
+      "join_us": "Unisciti a noi"
+    }
+  },
+  "openSourcePage": {
+    "title": "I nostri progetti Open Source",
+    "subtitle": "Esplora i progetti open source sviluppati da Pelagis Corporation, scopri i dettagli e contribuisci.",
+    "fetchError": "Si è verificato un errore durante il recupero dei repository.",
+    "noProjects": "Nessun progetto da mostrare al momento.",
+    "noDescription": "Nessuna descrizione aggiunta per questo progetto.",
+    "noDescriptionModal": "Nessuna descrizione disponibile.",
+    "projectLabel": "Progetto {visibility}",
+    "archived": "Archiviato",
+    "topicsHeading": "Argomenti e tecnologie",
+    "starsWatch": "Stelle / Osservatori",
+    "forksCount": "Fork",
+    "openIssues": "Issue aperti",
+    "defaultBranch": "Branch predefinito",
+    "repoSize": "Dimensione repo",
+    "createdAt": "Creato",
+    "updatedAt": "Aggiornato",
+    "cloneUrl": "URL di clonazione",
+    "copy": "Copia",
+    "copied": "Copiato! ✓",
+    "contributorsHeading": "Collaboratori",
+    "contributorsError": "Impossibile caricare i collaboratori.",
+    "noContributors": "Nessun collaboratore trovato per questo progetto.",
+    "contributionsCount": "{count} contributi",
+    "liveSite": "🌐 Sito live →",
+    "close": "Chiudi",
+    "loading": "Caricamento collaboratori…",
+    "viewOnGithub": "Vedi su GitHub →"
+  },
+  "overviewPage": {
+    "title": "Panoramica dell'ecosistema",
+    "subtitle": "Esplora la visione, i principi architetturali e la roadmap di Pelagis.",
+    "mission": {
+      "title": "La nostra missione",
+      "text": "In Pelagis costruiamo un ecosistema digitale sicuro, ad alte prestazioni e decentralizzato. Dalla verifica dell'identità agli assistenti personali IA, progettiamo infrastrutture di nuova generazione che consentono a persone e aziende di muoversi in sicurezza con il pieno controllo dei propri dati."
+    },
+    "pillars": {
+      "title": "Pilastri fondamentali",
+      "security": {
+        "title": "Sicurezza prima di tutto",
+        "desc": "Protezione crittografica per tutte le credenziali, principi zero-knowledge e archiviazione sicura."
+      },
+      "ux": {
+        "title": "UI ed esperienza premium",
+        "desc": "Design personalizzati con micro-interazioni, layout responsivi ed esperienze intuitive."
+      },
+      "decentralization": {
+        "title": "Infrastruttura decentralizzata",
+        "desc": "Web3, verifica blockchain e soluzioni di identità sovrana per eliminare singoli punti di errore."
+      }
+    },
+    "tech": {
+      "title": "Architettura e tecnologia",
+      "desc": "La nostra infrastruttura software è costruita con strumenti moderni, veloci e sicuri per garantire affidabilità e prestazioni.",
+      "stack": {
+        "frontend": "Tecnologie moderne tra cui Next.js, React e Framer Motion per interfacce interattive.",
+        "backend": "Ambienti Edge ad alte prestazioni, Cloudflare Workers e calcolo serverless.",
+        "web3": "Smart contract su credenziali verificabili, reti decentralizzate e protocolli moderni."
+      }
+    },
+    "roadmap": {
+      "title": "Roadmap dell'ecosistema",
+      "p1": {
+        "title": "Fase 1: Identità e autenticazione sicure",
+        "desc": "Introduzione di Pelagis ID, Authenticator e livelli di sicurezza unificati."
+      },
+      "p2": {
+        "title": "Fase 2: Web decentralizzato e verifica",
+        "desc": "Esplorazione Web3 tramite Chain Browser e certificati verificabili con CertWallet."
+      },
+      "p3": {
+        "title": "Fase 3: Assistenti IA e sistemi di domini",
+        "desc": "Integrazione dell'assistente IA Simay e lancio dei domini decentralizzati Pelagis per la risoluzione globale."
+      }
+    }
+  },
+  "community": {
+    "title": "Community",
+    "subtitle": "Pelagis è un ecosistema costruito insieme da giovani menti brillanti di tutto il mondo.",
+    "cards": {
+      "global": {
+        "title": "Community globale",
+        "desc": "Collaboratori di lingue e culture diverse riuniti sotto lo stesso tetto."
+      },
+      "build": {
+        "title": "Costruire insieme",
+        "desc": "Con la nostra cultura di collaborazione aperta, chiunque può trasformare le proprie idee in prodotti reali."
+      },
+      "opensource": {
+        "title": "Open Source",
+        "desc": "I nostri progetti sono aperti su GitHub; aspettiamo i tuoi contributi."
+      }
+    },
+    "cta": "Unisciti a noi"
+  },
+  "privacyPage": {
+    "title": "Informativa sulla privacy",
+    "updated": "Ultimo aggiornamento: 21 agosto 2026",
+    "intro": "In Pelagis Corporation prendiamo seriamente la tua privacy. Questa informativa spiega quali dati raccogliamo, come li usiamo e come li proteggiamo.",
+    "sections": [
+      {
+        "heading": "1. Dati raccolti",
+        "paragraphs": [
+          "Informazioni sull'account: dettagli di contatto di base come l'indirizzo e-mail alla creazione di un Pelagis ID.",
+          "Dati di utilizzo: statistiche anonimizzate sull'uso dei servizi e dati tecnici per analisi di prestazioni ed errori.",
+          "Informazioni sul dispositivo: tipo di browser, sistema operativo e preferenze linguistiche."
+        ]
+      },
+      {
+        "heading": "2. Come utilizziamo i dati",
+        "paragraphs": [
+          "Utilizziamo i dati raccolti per fornire, mantenere e migliorare i nostri servizi.",
+          "Per proteggere l'account, eseguire l'autenticazione e prevenire abusi.",
+          "Per inviare aggiornamenti di servizio, avvisi di sicurezza e comunicazioni di supporto."
+        ]
+      },
+      {
+        "heading": "3. Cookie e tecnologie di tracciamento",
+        "paragraphs": [
+          "Il nostro sito utilizza cookie strettamente necessari per la gestione delle sessioni e il salvataggio delle preferenze.",
+          "Non utilizziamo tracciatori pubblicitari di terze parti. Le analisi sono elaborate solo in forma aggregata e anonima."
+        ]
+      },
+      {
+        "heading": "4. Condivisione dei dati e terze parti",
+        "paragraphs": [
+          "Non vendiamo né affittiamo i tuoi dati a terzi, salvo obblighi di legge.",
+          "Condividiamo dati solo con i fornitori di infrastruttura necessari al funzionamento del servizio, soggetti agli stessi obblighi di protezione."
+        ]
+      },
+      {
+        "heading": "5. Sicurezza dei dati",
+        "paragraphs": [
+          "Tutte le credenziali utente sono protette crittograficamente secondo principi zero-knowledge.",
+          "I dati sono crittografati in transito con TLS e conservati in modo sicuro."
+        ]
+      },
+      {
+        "heading": "6. Conservazione ed eliminazione",
+        "paragraphs": [
+          "Conserviamo i dati solo per il tempo necessario al servizio o richiesto dalla legge.",
+          "Quando elimini il tuo account, i dati personali vengono cancellati permanentemente salvo obblighi legali."
+        ]
+      },
+      {
+        "heading": "7. I tuoi diritti",
+        "paragraphs": [
+          "Ai sensi del GDPR e della legge turca KVKK (n. 6698), hai il diritto di accedere, rettificare, eliminare e opporti al trattamento dei tuoi dati.",
+          "Puoi inviare richieste a info@pelagishq.com."
+        ]
+      },
+      {
+        "heading": "8. Privacy dei minori",
+        "paragraphs": [
+          "I nostri servizi non sono rivolti a minori di 13 anni e non raccogliamo consapevolmente i loro dati."
+        ]
+      },
+      {
+        "heading": "9. Modifiche all'informativa",
+        "paragraphs": [
+          "Potremmo aggiornare periodicamente questa informativa. Le modifiche rilevanti entrano in vigore alla pubblicazione."
+        ]
+      }
+    ],
+    "contactNote": "Per domande su questa informativa, contattaci a info@pelagishq.com. Indirizzo postale: Antalya, Turchia."
+  },
+  "termsPage": {
+    "title": "Termini di servizio",
+    "updated": "Ultimo aggiornamento: 21 agosto 2026",
+    "intro": "I presenti Termini di servizio regolano l'uso del sito web, delle applicazioni e dei servizi dell'ecosistema forniti da Pelagis Corporation.",
+    "sections": [
+      {
+        "heading": "1. Ambito del servizio",
+        "paragraphs": [
+          "Pelagis è un ecosistema tecnologico che include gestione dell'identità, credenziali Web3, domini decentralizzati, browser e assistenti IA.",
+          "I servizi sono disponibili in tutto il mondo; la disponibilità di specifiche funzioni può variare per Paese."
+        ]
+      },
+      {
+        "heading": "2. Account e gestione dell'identità",
+        "paragraphs": [
+          "Sei responsabile della sicurezza del tuo account Pelagis ID e non devi condividere le credenziali con terzi.",
+          "Le azioni effettuate tramite il tuo account si considerano eseguite per tuo conto."
+        ]
+      },
+      {
+        "heading": "3. Uso accettabile",
+        "paragraphs": [
+          "Non puoi utilizzare i servizi per attività illegali, violare diritti altrui o compromettere la sicurezza.",
+          "Sono vietati abusi automatizzati, attacchi DoS, data scraping e reverse engineering."
+        ]
+      },
+      {
+        "heading": "4. Proprietà intellettuale",
+        "paragraphs": [
+          "Software, marchi e contenuti dell'ecosistema sono di proprietà o concessi in licenza a Pelagis Corporation.",
+          "I progetti open source sono soggetti alle licenze indicate nei rispettivi repository."
+        ]
+      },
+      {
+        "heading": "5. Servizi Web3 e blockchain",
+        "paragraphs": [
+          "Le transazioni su blockchain sono irreversibili. Sei l'unico responsabile delle tue chiavi private e frasi di recupero.",
+          "Pelagis non è responsabile delle commissioni di rete o del comportamento di protocolli di terze parti."
+        ]
+      },
+      {
+        "heading": "6. Esclusione e limitazione di responsabilità",
+        "paragraphs": [
+          "I servizi sono forniti 'così come sono', senza garanzie esplicite o implicite.",
+          "Nella misura massima consentita dalla legge, Pelagis non è responsabile per danni indiretti, incidentali o consequenziali."
+        ]
+      },
+      {
+        "heading": "7. Modifiche e cessazione",
+        "paragraphs": [
+          "Ci riserviamo il diritto di modificare o interrompere i servizi e di sospendere gli account in caso di violazione.",
+          "Puoi interrompere l'uso in qualsiasi momento eliminando il tuo account."
+        ]
+      },
+      {
+        "heading": "8. Legge applicabile",
+        "paragraphs": [
+          "Le controversie sono regolate dalle leggi della Repubblica di Turchia presso i tribunali di Antalya."
+        ]
+      },
+      {
+        "heading": "9. Contatti",
+        "paragraphs": [
+          "Per domande su questi termini, scrivi a info@pelagishq.com."
+        ]
+      }
+    ],
+    "contactNote": "Pelagis Corporation — Antalya, Turchia. Le versioni aggiornate entrano in vigore immediatamente alla pubblicazione."
+  },
+  "productTerms": {
+    "title": "Accordi prodotto",
+    "updated": "Ultimo aggiornamento: 21 agosto 2026",
+    "backToProduct": "Torna al prodotto",
+    "generalNote": "Questi termini specifici integrano i Termini di servizio e l'Informativa sulla privacy di Pelagis. In caso di conflitto prevalgono i termini specifici.",
+    "contactNote": "Per domande su questi accordi, scrivi a info@pelagishq.com.",
+    "generic": {
+      "intro": "Questo documento contiene i termini specifici che regolano l'uso del relativo prodotto Pelagis.",
+      "sections": [
+        {
+          "heading": "Licenza",
+          "paragraphs": ["Il prodotto è fornito con licenza non trasferibile per uso personale e commerciale."]
+        },
+        {
+          "heading": "Trattamento dei dati",
+          "paragraphs": ["I tuoi dati sono trattati solo nella misura necessaria al funzionamento del servizio; consulta la nostra Informativa sulla privacy."]
+        }
+      ]
+    },
+    "items": {
+      "authenticator": {
+        "intro": "I seguenti termini si applicano specificamente all'uso dell'app Authenticator.",
+        "sections": [
+          {
+            "heading": "Backup e ripristino",
+            "paragraphs": [
+              "Per usare il backup crittografato devi impostare una passphrase robusta. Se la dimentichi, i backup non saranno accessibili.",
+              "Sei l'unico responsabile della sicurezza dei dati di recupero; Pelagis non risponde della perdita dei codici."
+            ]
+          },
+          {
+            "heading": "Trattamento dei dati e Zero Knowledge",
+            "paragraphs": [
+              "I token di verifica sono memorizzati localmente per impostazione predefinita e mai inviati ai nostri server.",
+              "Con la sincronizzazione attiva, i dati sono trasferiti con crittografia end-to-end; Pelagis non può leggerli."
+            ]
+          },
+          {
+            "heading": "Limitazione di responsabilità",
+            "paragraphs": [
+              "Pelagis non è responsabile per danni dovuti a un orologio di sistema errato o alla perdita del dispositivo."
+            ]
+          }
+        ]
+      },
+      "certwallet": {
+        "intro": "I seguenti termini si applicano specificamente ai servizi di credenziali blockchain di CertWallet.",
+        "sections": [
+          {
+            "heading": "Registri on-chain",
+            "paragraphs": [
+              "I certificati emessi o verificati su blockchain sono irreversibili. Eventuali correzioni possono richiedere una nuova transazione."
+            ]
+          },
+          {
+            "heading": "Sicurezza delle chiavi private",
+            "paragraphs": [
+              "La sicurezza delle chiavi private e delle frasi di recupero è interamente tua responsabilità; Pelagis non vi accede mai.",
+              "In caso di perdita delle chiavi, l'accesso alle credenziali on-chain può andare perso definitivamente."
+            ]
+          },
+          {
+            "heading": "Condivisione delle credenziali",
+            "paragraphs": [
+              "Decidi tu con chi condividere le tue credenziali verificabili e sei responsabile della loro accuratezza."
+            ]
+          },
+          {
+            "heading": "Commissioni di rete",
+            "paragraphs": [
+              "Le commissioni su blockchain come Sui Network sono stabilite da reti terze; Pelagis non le controlla."
+            ]
+          }
+        ]
+      },
+      "chain": {
+        "intro": "I seguenti termini si applicano specificamente all'uso di Chain Browser.",
+        "sections": [
+          {
+            "heading": "Integrazione del portafoglio",
+            "paragraphs": [
+              "Le chiavi private del portafoglio integrato restano sul tuo dispositivo. Ogni firma richiede la tua approvazione."
+            ]
+          },
+          {
+            "heading": "Accesso alle dApp",
+            "paragraphs": [
+              "Le applicazioni decentralizzate (dApp) sono sviluppate da terzi; Pelagis non è responsabile del loro contenuto o sicurezza.",
+              "Spetta a te valutare una dApp prima di collegarvi il portafoglio."
+            ]
+          },
+          {
+            "heading": "Avvisi di sicurezza",
+            "paragraphs": [
+              "Fai attenzione ai tentativi di phishing su siti Web2 e Web3. Il browser offre protezioni di base ma non elimina ogni rischio."
+            ]
+          }
+        ]
+      },
+      "domains": {
+        "intro": "I seguenti termini si applicano specificamente al servizio di registrazione di domini decentralizzati Pelagis (.id, .pelagis).",
+        "sections": [
+          {
+            "heading": "Registrazione del dominio",
+            "paragraphs": [
+              "I domini sono registrati in base all'ordine di arrivo. In caso di richieste simultanee decide la conferma blockchain.",
+              "Per contestazioni su marchi può essere avviata una procedura di risoluzione delle controversie."
+            ]
+          },
+          {
+            "heading": "Rinnovo e scadenza",
+            "paragraphs": [
+              "I domini non rinnovati tornano disponibili. I promemoria di scadenza non garantiscono la consegna."
+            ]
+          },
+          {
+            "heading": "DNS e gestione",
+            "paragraphs": [
+              "Sei responsabile dell'accuratezza dei record DNS aggiunti e dei relativi contenuti."
+            ]
+          },
+          {
+            "heading": "Sospensione",
+            "paragraphs": [
+              "In caso di attività illegali, phishing o violazione di diritti altrui, il dominio può essere sospeso."
+            ]
+          }
+        ]
+      },
+      "Simay": {
+        "intro": "I seguenti termini si applicano specificamente all'uso dell'assistente IA Simay.",
+        "sections": [
+          {
+            "heading": "Risposte dell'IA",
+            "paragraphs": [
+              "Le risposte prodotte da Simay sono puramente informative e non costituiscono consulenza legale, medica o finanziaria.",
+              "I risultati possono essere imprecisi o incompleti; verifica sempre prima di decisioni critiche."
+            ]
+          },
+          {
+            "heading": "Accesso tra app",
+            "paragraphs": [
+              "Simay accede alle altre app solo entro i limiti da te esplicitamente autorizzati."
+            ]
+          },
+          {
+            "heading": "Limiti d'uso",
+            "paragraphs": [
+              "È vietato usare l'assistente per generare contenuti illegali, molestare altri o abusare delle risorse di sistema."
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

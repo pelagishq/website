@@ -36,6 +36,20 @@ const getContactEmail = () => {
   return `info@${hostname}`;
 };
 
+const OG_LOCALE_MAP: Record<string, string> = {
+  tr: 'tr_TR',
+  en: 'en_US',
+  de: 'de_DE',
+  fr: 'fr_FR',
+  es: 'es_ES',
+  it: 'it_IT',
+  pt: 'pt_PT',
+  nl: 'nl_NL',
+  ru: 'ru_RU',
+};
+
+export const getOgLocale = (locale: string) => OG_LOCALE_MAP[locale] ?? 'en_US';
+
 const generateSiteMetadata = ({
                                 title,
                                 description,
@@ -58,7 +72,7 @@ const generateSiteMetadata = ({
       description,
       url,
       siteName: "Pelagis Corporation",
-      locale: locale === 'tr' ? 'tr_TR' : 'en_US',
+      locale: getOgLocale(locale),
       type: 'website',
       images,
     },
