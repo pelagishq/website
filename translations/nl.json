@@ -2,14 +2,14 @@
   "hero": {
     "headline": "Pelagis",
     "tagline": "Voorbij grenzen",
-    "subhead": "Vele talen, één visie: jonge talenten bij Pelagis bouwen samen aan de toekomst.",
-    "metaDescription": "Pelagis is een wereldwijd technologie-ecosysteem waar jonge talenten van over de hele wereld samen bouwen aan beveiliging, AI en Web3.",
+    "subhead": "Verschillende talen, één visie: bij Pelagis coderen jonge geesten samen de toekomst.",
+    "metaDescription": "Pelagis is een wereldwijd technologie-ecosysteem waarin jonge geesten van over de hele wereld samen de toekomst bouwen op het gebied van beveiliging, AI en Web3.",
     "ctaPrimary": "Ecosysteem verkennen",
-    "ctaSecondary": "Starten met Pelagis ID"
+    "ctaSecondary": "Aan de slag met Pelagis ID"
   },
   "ecosystem": {
     "title": "Projecten",
-    "description": "Ontdek onze ecosysteem-applicaties ontworpen voor beveiliging, efficiëntie en Web3.",
+    "description": "Ontdek onze ecosysteemtoepassingen die zijn ontworpen voor beveiliging, productiviteit en Web3.",
     "viewAll": "Alle projecten bekijken"
   },
   "footer": {
@@ -21,7 +21,7 @@
     "products": "Projecten",
     "resources": "Bronnen",
     "privacyPolicy": "Privacybeleid",
-    "termsOfService": "Servicevoorwaarden",
+    "termsOfService": "Gebruiksvoorwaarden",
     "systemStatus": "Systeemstatus",
     "support": "Ondersteuning",
     "copyright": "Pelagis Corporation. Alle rechten voorbehouden.",
@@ -40,30 +40,30 @@
   "about": {
     "headline": "Diepgaande oplossingen,",
     "highlight": "Grenzeloze technologie",
-    "subhead": "Bij Pelagis bouwen we aan de volgende generatie digitale infrastructuur. Van veilig identiteitsbeheer tot uitgebreide clouddiensten: ons platform helpt je vooruit in het digitale tijdperk.",
+    "subhead": "Bij Pelagis bouwen we de volgende generatie digitale infrastructuur. Van veilig identiteitsbeheer tot complete clouddiensten: ons platform stelt je in staat te floreren in het digitale tijdperk.",
     "ctaExplore": "Projecten verkennen",
     "cards": {
       "overview": {
         "title": "Overzicht",
-        "desc": "Een diepe duik in onze visie, architectuurprincipes en ecosysteem-roadmap."
+        "desc": "Een diepgaande blik op onze visie, architectuurrichtlijnen en ecosysteem-roadmap."
       },
       "team": {
         "title": "Team",
-        "desc": "Ontdek ons getalenteerde team en hun expertisegebieden."
+        "desc": "Ontdek ons getalenteerde team en hun vakgebieden."
       },
       "policies": {
         "title": "Beleid en certificeringen",
-        "desc": "Lees over onze beveiligingsbeloften, privacybeleid en certificeringen."
+        "desc": "Lees onze beveiligingsbeloften, privacybeleid en compliance-certificeringen."
       }
     }
   },
   "products": {
     "title": "Projecten",
-    "subtitle": "Ontdek onze ecosysteem-applicaties ontworpen voor beveiliging, efficiëntie en Web3.",
+    "subtitle": "Ontdek onze ecosysteemtoepassingen die zijn ontworpen voor beveiliging, productiviteit en Web3.",
     "detailsHeading": "Productdetails",
     "linksHeading": "Gerelateerde links",
     "contributors": "Bijdragers",
-    "contributors_uba_text": "Bijdragen geleverd ",
+    "contributors_uba_text": "Heeft bijgedragen",
     "download": "Downloaden",
     "viewTerms": "Productovereenkomsten",
     "categories": {
@@ -72,53 +72,24 @@
       "Web3": "Web3",
       "Education": "Onderwijs",
       "Domains": "Domeinen",
-      "AI": "AI",
+      "AI": "Kunstmatige intelligentie",
       "Personal Assistant": "Persoonlijke assistent"
     },
     "items": {
       "authenticator": {
-        "name": "Authenticator",
-        "description": "Moderne Authenticator-app met geavanceerde import/export en wachtwoordbeveiliging.",
+        "description": "Een moderne Authenticator-app met geavanceerde import/export en wachtwoordbeveiliging.",
         "details": [
           "Biometrische vergrendeling voor naadloze toegang",
-          "Versleutelde back-up en herstel",
-          "Koppeling en synchronisatie tussen apparaten"
+          "Versleutelde back-up en herstel voor veilig herstel",
+          "Koppeling en synchronisatie tussen apparaten voor moeiteloos gebruik"
         ]
       },
-      "certwallet": {
-        "name": "CertWallet",
-        "description": "Een veilige kluis op het Sui Network voor digitale identiteiten, diploma's en verifieerbare prestaties.",
+      "connect": {
+        "description": "De specifieke voorwaarden voor het gebruik van de Pelagis Connect-app voor verbinding tussen apparaten staan hieronder beschreven.",
         "details": [
-          "Blockchain-gebaseerde uitgifte en verificatie van certificaten",
-          "Verifieerbare identiteiten deelbaar met vertrouwde partijen",
-          "Beschermt academische en professionele gegevens cryptografisch"
-        ]
-      },
-      "chain": {
-        "name": "Chain Browser",
-        "description": "Een Web2 + Web3-browser voor het moderne tijdperk, met ingebouwde wallet en dApp-toegang.",
-        "details": [
-          "Ingebouwde wallet en adresbeheerder",
-          "Geoptimaliseerde Web3-browse-ervaring",
-          "Ontdekking en toegang tot gedecentraliseerde applicaties"
-        ]
-      },
-      "domains": {
-        "name": "Domains",
-        "description": "Gedecentraliseerde domeinregistratieservice voor het Web2 + Web3-tijdperk.",
-        "details": [
-          "Registratie van .id- en .pelagis-domeinen",
-          "Veilig DNS- en eigendomsbeheer",
-          "Integratie met Web3-identiteit en wallets"
-        ]
-      },
-      "Simay": {
-        "name": "Simay",
-        "description": "AI-gestuurde persoonlijke assistent voor productiviteit en slimme workflows.",
-        "details": [
-          "Contextbewuste taakassistent",
-          "Productiviteitstools via natuurlijke taal",
-          "App-overschrijdende workflows"
+          "Bestandsoverdracht: tekst/URL delen en bestanden verzenden/ontvangen via een apart datakanaal (poort 1717) met voortgangsregistratie\n",
+          "Externe invoer: je telefoon gebruiken als touchpad + toetsenbord en presentatie-afstandsbediening",
+          "Apparaatacties: vinden (geluid/belsignaal), schermvergrendeling, Wake On LAN / afsluiten / opnieuw opstarten"
         ]
       }
     }
@@ -127,32 +98,32 @@
     "heading": "Team",
     "roles": {
       "ceo_dev": "Ontwikkelaar",
-      "dev_designer": "Ontwikkelaar / Map & UI Designer",
+      "dev_designer": "Ontwikkelaar / Kaart- & UI-ontwerper",
       "modeler": "3D-modelleur",
-      "animator": "Animatie & Geluidseffecten",
-      "tester": "QA-tester",
-      "open_position": "3D-modelleur (Open vacature)",
+      "animator": "Animatie & geluidseffecten",
+      "tester": "QA-testleider",
+      "open_position": "3D-modelleur (Openstaande vacature)",
       "join_us": "Doe mee"
     }
   },
   "openSourcePage": {
-    "title": "Onze Open Source-projecten",
-    "subtitle": "Verken de open-sourceprojecten van Pelagis Corporation, bekijk de details en draag bij.",
+    "title": "Onze opensourceprojecten",
+    "subtitle": "Bekijk de opensourceprojecten ontwikkeld door Pelagis Corporation, bekijk de details en draag bij.",
     "fetchError": "Er is een fout opgetreden bij het ophalen van de repositories.",
-    "noProjects": "Nog geen projecten om weer te geven.",
-    "noDescription": "Er is nog geen beschrijving toegevoegd voor dit project.",
+    "noProjects": "Er zijn nog geen projecten gevonden om weer te geven.",
+    "noDescription": "Er is nog geen beschrijving opgegeven voor dit project.",
     "noDescriptionModal": "Geen beschrijving beschikbaar.",
-    "projectLabel": "{visibility} Project",
+    "projectLabel": "{visibility} project",
     "archived": "Gearchiveerd",
-    "topicsHeading": "Onderwerpen & technologieën",
-    "starsWatch": "Sterren / Volgers",
-    "forksCount": "Forks",
-    "openIssues": "Open issues",
+    "topicsHeading": "Tags & technologieën",
+    "starsWatch": "Sterren / Watch",
+    "forksCount": "Aantal forks",
+    "openIssues": "Openstaande issues",
     "defaultBranch": "Standaardbranch",
-    "repoSize": "Repo-grootte",
-    "createdAt": "Aangemaakt",
-    "updatedAt": "Bijgewerkt",
-    "cloneUrl": "Clone-URL",
+    "repoSize": "Projectgrootte",
+    "createdAt": "Aangemaakt op",
+    "updatedAt": "Bijgewerkt op",
+    "cloneUrl": "Kloon-URL",
     "copy": "Kopiëren",
     "copied": "Gekopieerd! ✓",
     "contributorsHeading": "Bijdragers",
@@ -162,70 +133,70 @@
     "liveSite": "🌐 Live website →",
     "close": "Sluiten",
     "loading": "Bijdragers laden…",
-    "viewOnGithub": "Bekijk op GitHub →"
+    "viewOnGithub": "Bekijken op GitHub →"
   },
   "overviewPage": {
-    "title": "Ecosysteem-overzicht",
+    "title": "Ecosysteemoverzicht",
     "subtitle": "Ontdek de visie, architectuurprincipes en roadmap achter Pelagis.",
     "mission": {
       "title": "Onze missie",
-      "text": "Bij Pelagis bouwen we een veilig, krachtig en gedecentraliseerd digitaal ecosysteem. Van identiteitsverificatie tot persoonlijke AI-assistenten ontwerpen we infrastructuren waarmee mensen en bedrijven veilig kunnen handelen met volledige controle over hun gegevens."
+      "text": "Bij Pelagis bouwen we aan een veilig, krachtig en gedecentraliseerd digitaal ecosysteem. Van authenticatie tot persoonlijke AI-assistenten ontwerpen we infrastructuur van de volgende generatie waarmee individuen en bedrijven veilig door de digitale wereld kunnen navigeren met volledige controle over hun gegevens."
     },
     "pillars": {
       "title": "Kernpijlers",
       "security": {
-        "title": "Veiligheid eerst",
-        "desc": "Cryptografische bescherming voor alle gebruikersgegevens, zero-knowledge-principes en veilige opslag."
+        "title": "Beveiliging voorop",
+        "desc": "Cryptografische bescherming, zero-knowledge-principes en veilige opslag voor alle gebruikersgegevens."
       },
       "ux": {
         "title": "Premium UI & ervaring",
-        "desc": "Op maat gemaakte ontwerpen met micro-interacties, responsieve lay-outs en intuïtieve gebruikerservaring."
+        "desc": "Aangepaste ontwerpen met micro-interacties, responsieve lay-outs en intuïtieve gebruikerservaringen."
       },
       "decentralization": {
         "title": "Gedecentraliseerde infrastructuur",
-        "desc": "Web3, blockchain-verificatie en soevereine identiteitsoplossingen om centrale zwakke punten te voorkomen."
+        "desc": "Web3, blockchain-verificatie en soevereine identiteitsoplossingen om centrale faalpunten te elimineren."
       }
     },
     "tech": {
-      "title": "Architectuur en technologie",
-      "desc": "Onze software-infrastructuur is gebouwd met moderne, snelle en veilige tools voor betrouwbaarheid en prestaties.",
+      "title": "Architectuur & technologie",
+      "desc": "Onze software-infrastructuur is gebouwd met moderne, snelle en veilige tools om betrouwbaarheid en prestaties te garanderen.",
       "stack": {
-        "frontend": "Moderne technologieën waaronder Next.js, React en Framer Motion voor interactieve interfaces.",
-        "backend": "Krachtige Edge-omgevingen, Cloudflare Workers en serverless computing.",
-        "web3": "Slimme contracten voor verifieerbare referenties, gedecentraliseerde netwerken en moderne protocollen."
+        "frontend": "Moderne technologieën waaronder Next.js, React en Framer Motion voor hoogwaardige interactieve interfaces.",
+        "backend": "Krachtige Edge-runtimes, Cloudflare Workers en Serverless computing.",
+        "web3": "Verifieerbare referenties, gedecentraliseerde netwerken en smart contracts op moderne protocollen."
       }
     },
     "roadmap": {
       "title": "Ecosysteem-roadmap",
       "p1": {
-        "title": "Fase 1: Veilige identiteit en authenticatie",
-        "desc": "Introductie van Pelagis ID, Authenticator en uniforme beveiligingslagen."
+        "title": "Fase 1: Veilige identiteit & authenticatie",
+        "desc": "Lancering van Pelagis ID, Authenticator en uniforme beveiligingslagen om een vertrouwensprotocol op te zetten."
       },
       "p2": {
-        "title": "Fase 2: Gedecentraliseerd web en verificatie",
-        "desc": "Web3-verkenning via Chain Browser en verifieerbaar certificaatbezit met CertWallet."
+        "title": "Fase 2: Gedecentraliseerd web & verificatie",
+        "desc": "Web3-verkenning mogelijk maken via Chain Browser en verifieerbaar certificaatbezit met CertWallet."
       },
       "p3": {
-        "title": "Fase 3: AI-assistenten en domeinsystemen",
-        "desc": "Integratie van de Simay AI-assistent en uitrol van gedecentraliseerde Pelagis-domeinen voor wereldwijde adresresolutie."
+        "title": "Fase 3: AI-assistenten & domeinsystemen",
+        "desc": "Integratie van de Simay AI-assistent en uitrol van gedecentraliseerde Pelagis-domeinen voor wereldwijde adresomzetting."
       }
     }
   },
   "community": {
     "title": "Community",
-    "subtitle": "Pelagis is een ecosysteem dat samen wordt gebouwd door slimme jonge talenten van over de hele wereld.",
+    "subtitle": "Pelagis is een ecosysteem dat samen wordt gebouwd door slimme jonge geesten van over de hele wereld.",
     "cards": {
       "global": {
         "title": "Wereldwijde community",
-        "desc": "Bijdragers uit verschillende talen en culturen komen samen onder één dak."
+        "desc": "Bijdragers uit diverse talen en culturen komen samen onder één dak."
       },
       "build": {
         "title": "Samen bouwen",
-        "desc": "Met onze open samenwerkingscultuur kan iedereen ideeën omzetten in echte producten."
+        "desc": "Door onze cultuur van open samenwerking kan iedereen zijn ideeën omzetten in echte producten."
       },
       "opensource": {
         "title": "Open Source",
-        "desc": "Onze projecten zijn open op GitHub; we kijken uit naar jouw bijdragen."
+        "desc": "Onze projecten staan open op GitHub; we verwelkomen je bijdragen."
       }
     },
     "cta": "Doe mee"
@@ -233,292 +204,296 @@
   "privacyPage": {
     "title": "Privacybeleid",
     "updated": "Laatst bijgewerkt: 21 augustus 2026",
-    "intro": "Bij Pelagis Corporation nemen we uw privacy serieus. Dit beleid legt uit welke gegevens we verzamelen, hoe we ze gebruiken en hoe we ze beschermen.",
+    "intro": "Bij Pelagis Corporation hechten we veel waarde aan je privacy. Dit beleid legt uit welke gegevens we verzamelen wanneer je de producten en diensten in ons ecosysteem gebruikt, en hoe we deze gebruiken en beschermen.",
     "sections": [
       {
         "heading": "1. Gegevens die we verzamelen",
         "paragraphs": [
-          "Accountgegevens: basiscontactgegevens zoals uw e-mailadres bij het aanmaken van een Pelagis ID.",
-          "Gebruiksgegevens: geanonimiseerde statistieken over het gebruik van onze diensten en technische prestatiegegevens.",
-          "Apparaatgegevens: browsertype, besturingssysteem en taalvoorkeuren."
+          "Accountgegevens: wanneer je een Pelagis ID aanmaakt, verzamelen we basiscontactgegevens zoals je e-mailadres.",
+          "Gebruiksgegevens: geanonimiseerde statistieken over hoe je onze diensten gebruikt; technische gegevens voor prestatie- en foutanalyse.",
+          "Apparaatgegevens: technische details over je apparaat, zoals browsertype, besturingssysteem en taalvoorkeuren."
         ]
       },
       {
         "heading": "2. Hoe we gegevens gebruiken",
         "paragraphs": [
-          "We gebruiken de verzamelde gegevens om onze diensten te leveren, onderhouden en verbeteren.",
-          "Om uw account te beveiligen, authenticatie uit te voeren en misbruik te voorkomen.",
-          "Om service-updates, beveiligingswaarschuwingen en ondersteuning te sturen."
+          "We gebruiken de verzamelde gegevens om onze diensten te leveren, te onderhouden en te verbeteren.",
+          "Om de beveiliging van je account te waarborgen, authenticatieprocessen uit te voeren en misbruik te voorkomen.",
+          "Om je service-updates, beveiligingswaarschuwingen en ondersteuningsgerelateerde berichten te sturen."
         ]
       },
       {
         "heading": "3. Cookies en trackingtechnologieën",
         "paragraphs": [
-          "Onze website gebruikt strikt noodzakelijke cookies voor sessiebeheer en het onthouden van voorkeuren.",
-          "We gebruiken geen advertentietrackers van derden. Analyses worden uitsluitend geaggregeerd en anoniem verwerkt."
+          "Onze site gebruikt strikt noodzakelijke cookies voor sessiebeheer en het onthouden van je voorkeuren.",
+          "We gebruiken geen trackers van derden voor advertentiedoeleinden. Analytische gegevens worden uitsluitend geaggregeerd en anoniem verwerkt."
         ]
       },
       {
         "heading": "4. Gegevensdeling en derden",
         "paragraphs": [
-          "We verkopen of verhuren uw gegevens niet aan derden, behalve indien wettelijk vereist.",
-          "We delen gegevens alleen met infrastructuurproviders die nodig zijn om onze diensten te draaien, onder gelijke beschermingsplichten."
+          "We verkopen of verhuren je gegevens niet aan derden, behalve wanneer dit wettelijk verplicht is.",
+          "We kunnen gegevens beperkt delen met infrastructuurproviders die nodig zijn om onze diensten te laten werken (bijv. cloud- en domeindiensten); deze partijen zijn ook verplicht je gegevens te beschermen."
         ]
       },
       {
         "heading": "5. Gegevensbeveiliging",
         "paragraphs": [
-          "Alle gebruikersgegevens worden cryptografisch beschermd volgens zero-knowledge-principes.",
-          "Gegevens worden tijdens overdracht versleuteld met TLS en veilig opgeslagen."
+          "Alle gebruikersreferenties worden cryptografisch beschermd; we hanteren zero-knowledge-principes.",
+          "Gegevens worden tijdens verzending versleuteld met TLS en veilig opgeslagen tegen ongeautoriseerde toegang."
         ]
       },
       {
         "heading": "6. Bewaring en verwijdering",
         "paragraphs": [
-          "We bewaren uw gegevens alleen zolang nodig is voor de dienstverlening of wettelijke verplichtingen.",
-          "Wanneer u uw account verwijdert, worden persoonlijke gegevens permanent gewist, behoudens wettelijke bewaartermijnen."
+          "We bewaren je gegevens alleen zolang als nodig is om de dienst te leveren of zolang wettelijke verplichtingen dit vereisen.",
+          "Wanneer je je account verwijdert, worden je persoonlijke gegevens permanent gewist, behoudens wettelijk verplichte bewaartermijnen."
         ]
       },
       {
-        "heading": "7. Uw rechten",
+        "heading": "7. Jouw rechten",
         "paragraphs": [
-          "Onder de AVG (GDPR) en de Turkse KVKK (wet nr. 6698) hebt u recht op inzage, correctie, verwijdering en bezwaar.",
-          "U kunt verzoeken sturen naar info@pelagishq.com."
+          "Op grond van Wet nr. 6698 (KVKK) en de AVG (GDPR) heb je het recht op inzage, rectificatie, verwijdering en bezwaar tegen de verwerking van je gegevens.",
+          "Je kunt je verzoeken sturen naar info@pelagishq.com; je aanvragen worden zo snel mogelijk beantwoord."
         ]
       },
       {
         "heading": "8. Privacy van kinderen",
         "paragraphs": [
-          "Onze diensten zijn niet gericht op kinderen onder de 13 jaar en we verzamelen niet bewust hun gegevens."
+          "Onze diensten zijn niet bedoeld voor kinderen jonger dan 13 jaar en we verzamelen niet bewust gegevens van gebruikers onder die leeftijd."
         ]
       },
       {
-        "heading": "9. Wijzigingen in het beleid",
+        "heading": "9. Beleidswijzigingen",
         "paragraphs": [
-          "We kunnen dit beleid van tijd tot tijd bijwerken. Belangrijke wijzigingen worden direct na publicatie van kracht."
+          "We kunnen dit beleid van tijd tot tijd bijwerken. Belangrijke wijzigingen worden op onze pagina aangekondigd en worden van kracht bij publicatie."
         ]
       }
     ],
-    "contactNote": "Neem voor vragen over dit beleid contact op via info@pelagishq.com. Postadres: Antalya, Turkije."
+    "contactNote": "Voor vragen over dit beleid kun je contact met ons opnemen via info@pelagishq.com. Postadres: Antalya, Turkije."
   },
   "termsPage": {
-    "title": "Servicevoorwaarden",
+    "title": "Gebruiksvoorwaarden",
     "updated": "Laatst bijgewerkt: 21 augustus 2026",
-    "intro": "Deze Servicevoorwaarden regelen het gebruik van de website, applicaties en ecosysteemdiensten van Pelagis Corporation.",
+    "intro": "Deze Gebruiksvoorwaarden regelen je gebruik van de website, applicaties en ecosysteemdiensten die worden aangeboden door Pelagis Corporation. Door onze diensten te gebruiken, ga je akkoord met deze voorwaarden.",
     "sections": [
       {
         "heading": "1. Reikwijdte van de dienst",
         "paragraphs": [
-          "Pelagis is een technologie-ecosysteem met identiteitsbeheer, Web3-referenties, gedecentraliseerde domeinen, een browser en AI-assistenten.",
-          "Diensten zijn wereldwijd beschikbaar; specifieke functies kunnen per land verschillen."
+          "Pelagis is een technologie-ecosysteem dat bestaat uit veilig identiteitsbeheer, Web3-referentie-infrastructuur, gedecentraliseerde domeinen, een browser en AI-aangedreven assistentoplossingen.",
+          "De diensten zijn wereldwijd toegankelijk; de beschikbaarheid van bepaalde functies kan per land verschillen."
         ]
       },
       {
-        "heading": "2. Account en identiteitsbeheer",
+        "heading": "2. Account- en identiteitsbeheer",
         "paragraphs": [
-          "U bent verantwoordelijk voor de veiligheid van uw Pelagis ID-account en mag inloggegevens niet delen.",
-          "Handelingen via uw account worden geacht namens u te zijn uitgevoerd."
+          "Je bent verantwoordelijk voor de beveiliging van je Pelagis ID-account. Je mag je accountgegevens niet delen met derden.",
+          "Handelingen die via je account worden verricht, worden geacht namens jou te zijn uitgevoerd."
         ]
       },
       {
         "heading": "3. Aanvaardbaar gebruik",
         "paragraphs": [
-          "U mag de diensten niet gebruiken voor onwettige activiteiten, inbreuk op rechten van anderen of het verzwakken van de beveiliging.",
-          "Geautomatiseerd misbruik, DDoS-aanvallen, datascraping en reverse engineering zijn verboden."
+          "Je mag de diensten niet gebruiken voor illegale activiteiten, om inbreuk te maken op de rechten van anderen of om de beveiliging van onze systemen te ondermijnen.",
+          "Geautomatiseerde exploitatie, denial-of-service-aanvallen, datascraping en pogingen tot reverse engineering zijn verboden."
         ]
       },
       {
         "heading": "4. Intellectueel eigendom",
         "paragraphs": [
-          "Software, merken en inhoud binnen het ecosysteem zijn eigendom van of in licentie gegeven aan Pelagis Corporation.",
-          "Onze open-sourceprojecten vallen onder de licenties die in de respectieve repositories zijn vermeld."
+          "De software, handelsmerken en inhoud binnen het ecosysteem behoren toe aan of zijn in licentie gegeven aan Pelagis Corporation.",
+          "Onze opensourceprojecten vallen onder de opensourcelicenties die in hun respectieve repositories zijn gespecificeerd."
         ]
       },
       {
         "heading": "5. Web3- en blockchaindiensten",
         "paragraphs": [
-          "Transacties op de blockchain zijn onomkeerbaar. U bent als enige verantwoordelijk voor uw privésleutels en herstelzinnen.",
-          "Pelagis is niet aansprakelijk voor netwerkkosten of het gedrag van protocollen van derden."
+          "Transacties op de blockchain zijn onomkeerbaar. Je bent als enige verantwoordelijk voor de beveiliging van je privésleutels en herstelzinnen.",
+          "Pelagis kan niet verantwoordelijk worden gehouden voor transactiekosten op gedecentraliseerde netwerken of het gedrag van protocollen van derden."
         ]
       },
       {
-        "heading": "6. Disclaimer en aansprakelijkheidsbeperking",
+        "heading": "6. Disclaimer en beperking van aansprakelijkheid",
         "paragraphs": [
-          "De diensten worden geleverd 'zoals ze zijn', zonder expliciete of impliciete garanties.",
-          "Voor zover wettelijk toegestaan is Pelagis niet aansprakelijk voor indirecte of gevolgschade."
+          "De diensten worden geleverd 'zoals ze zijn'. Er worden geen expliciete of impliciete garanties gegeven, inclusief verkoopbaarheid of geschiktheid voor een bepaald doel.",
+          "Voor zover wettelijk toegestaan is Pelagis niet aansprakelijk voor enige indirecte, incidentele of bijzondere schade die voortvloeit uit het gebruik van de diensten."
         ]
       },
       {
-        "heading": "7. Wijzigingen en beëindiging",
+        "heading": "7. Dienstwijzigingen en beëindiging",
         "paragraphs": [
-          "We behouden ons het recht voor diensten te wijzigen of te beëindigen en accounts bij schending op te schorten.",
-          "U kunt het gebruik op elk moment stoppen door uw account te verwijderen."
+          "We behouden ons het recht voor om de diensten te verbeteren, te wijzigen of stop te zetten. Als je deze voorwaarden schendt, kunnen we je account opschorten of beëindigen.",
+          "Je kunt op elk moment stoppen met het gebruik van de diensten door je account te verwijderen."
         ]
       },
       {
         "heading": "8. Toepasselijk recht",
         "paragraphs": [
-          "Geschillen worden beheerst door de wetten van de Republiek Turkije bij de rechtbanken van Antalya."
+          "Op geschillen die voortvloeien uit deze voorwaarden is het recht van de Republiek Turkije van toepassing en de rechtbanken van Antalya zijn bevoegd."
         ]
       },
       {
         "heading": "9. Contact",
         "paragraphs": [
-          "Schrijf voor vragen over deze voorwaarden naar info@pelagishq.com."
+          "Voor vragen over deze voorwaarden kun je schrijven naar info@pelagishq.com."
         ]
       }
     ],
-    "contactNote": "Pelagis Corporation — Antalya, Turkije. Bijgewerkte versies worden direct bij publicatie van kracht."
+    "contactNote": "Pelagis Corporation — Antalya, Turkije. Bijgewerkte versies van deze voorwaarden worden van kracht bij publicatie."
   },
   "productTerms": {
     "title": "Productovereenkomsten",
     "updated": "Laatst bijgewerkt: 21 augustus 2026",
     "backToProduct": "Terug naar product",
-    "generalNote": "Deze productspecifieke voorwaarden vormen een aanvulling op de algemene Servicevoorwaarden en het Privacybeleid van Pelagis. Bij tegenstrijdigheid prevaleren de productspecifieke voorwaarden.",
-    "contactNote": "Schrijf voor vragen over deze overeenkomsten naar info@pelagishq.com.",
+    "generalNote": "Deze productspecifieke voorwaarden vormen een aanvulling op de algemene Gebruiksvoorwaarden en het Privacybeleid van Pelagis. In geval van strijdigheid prevaleren de productspecifieke voorwaarden.",
+    "contactNote": "Voor vragen over deze overeenkomsten kun je schrijven naar info@pelagishq.com.",
     "generic": {
-      "intro": "Dit document bevat de specifieke voorwaarden voor het gebruik van het betreffende Pelagis-product.",
+      "intro": "Dit document bevat de specifieke voorwaarden voor het gebruik van dit Pelagis-product.",
       "sections": [
         {
           "heading": "Licentie",
-          "paragraphs": ["Het product wordt aangeboden onder een niet-overdraagbare licentie voor persoonlijk en commercieel gebruik."]
+          "paragraphs": [
+            "Het product wordt geleverd met een niet-overdraagbare licentie voor persoonlijk en commercieel gebruik."
+          ]
         },
         {
           "heading": "Gegevensverwerking",
-          "paragraphs": ["Uw gegevens worden alleen verwerkt voor zover nodig voor de werking van de dienst; zie ons Privacybeleid."]
+          "paragraphs": [
+            "Je gegevens worden alleen verwerkt voor zover nodig voor de werking van de dienst; raadpleeg ons algemene Privacybeleid voor details."
+          ]
         }
       ]
     },
     "items": {
       "authenticator": {
-        "intro": "De volgende voorwaarden zijn specifiek van toepassing op het gebruik van de Authenticator-app.",
+        "intro": "De specifieke voorwaarden voor het gebruik van de Authenticator-app staan hieronder beschreven.",
         "sections": [
           {
             "heading": "Back-up en herstel",
             "paragraphs": [
-              "Voor versleutelde back-ups moet u een sterke wachtwoordzin instellen. Bij vergeten vervalt de toegang tot back-ups.",
-              "U bent als enige verantwoordelijk voor uw herstelgegevens; Pelagis is niet aansprakelijk voor verlies van codes."
+              "Om de versleutelde back-up- en herstelfunctie te gebruiken, moet je een sterk back-upwachtwoord instellen. Als je je wachtwoord vergeet, zijn je back-ups niet toegankelijk.",
+              "Je bent als enige verantwoordelijk voor de beveiliging van je herstelgegevens; Pelagis kan niet verantwoordelijk worden gehouden voor verloren verificatiecodes als gevolg van een vergeten wachtwoord."
             ]
           },
           {
-            "heading": "Gegevensverwerking en Zero Knowledge",
+            "heading": "Gegevensverwerking en Zero-Knowledge",
             "paragraphs": [
-              "Uw verificatietokens worden standaard lokaal op uw apparaat opgeslagen en nooit naar onze servers verzonden.",
-              "Bij synchronisatie worden gegevens end-to-end versleuteld overgedragen; Pelagis kan de inhoud niet lezen."
+              "Standaard worden je verificatietokens uitsluitend op je apparaat opgeslagen en niet naar onze servers verzonden.",
+              "Als koppeling tussen apparaten is ingeschakeld, worden je gegevens end-to-end versleuteld verzonden; Pelagis kan de inhoud ervan niet lezen."
             ]
           },
           {
-            "heading": "Aansprakelijkheidsbeperking",
+            "heading": "Beperking van aansprakelijkheid",
             "paragraphs": [
-              "Pelagis is niet aansprakelijk voor schade door een onjuiste apparaatklok of apparaatverlies."
+              "Pelagis is niet aansprakelijk voor schade als gevolg van het niet tijdig kunnen genereren van verificatiecodes door een onjuiste apparaatklok of apparaatverlies."
             ]
           }
         ]
       },
       "certwallet": {
-        "intro": "De volgende voorwaarden zijn specifiek van toepassing op de blockchain-referentiediensten van CertWallet.",
+        "intro": "De specifieke voorwaarden voor het gebruik van de op blockchain gebaseerde referentiediensten van CertWallet staan hieronder beschreven.",
         "sections": [
           {
             "heading": "On-chain registraties",
             "paragraphs": [
-              "Certificaten die op de blockchain zijn uitgegeven of geverifieerd zijn onomkeerbaar. Correcties vereisen mogelijk een nieuwe transactie."
+              "Certificaten die op de blockchain zijn uitgegeven of geverifieerd, zijn technisch onomkeerbaar. Het corrigeren van registraties met onjuiste informatie kan een nieuwe transactie vereisen."
             ]
           },
           {
             "heading": "Beveiliging van privésleutels",
             "paragraphs": [
-              "De veiligheid van uw privésleutels en herstelzinnen is volledig uw verantwoordelijkheid; Pelagis heeft hier nooit toegang toe.",
-              "Bij sleutelverlies kan de toegang tot uw on-chain referenties permanent verloren gaan."
+              "De beveiliging van de privésleutels en herstelzinnen van je wallet is volledig jouw verantwoordelijkheid; Pelagis heeft nooit toegang tot deze informatie en slaat deze niet op.",
+              "Bij verlies van de sleutel kan de toegang tot je on-chain referenties permanent verloren gaan."
             ]
           },
           {
-            "heading": "Referenties delen",
+            "heading": "Delen van referenties",
             "paragraphs": [
-              "U beslist zelf met wie u verifieerbare referenties deelt en bent verantwoordelijk voor de juistheid ervan."
+              "De beslissing met welke partijen je je verifieerbare referenties deelt, ligt volledig bij jou. Je bent verantwoordelijk voor de juistheid van de informatie die je deelt."
             ]
           },
           {
             "heading": "Netwerkkosten",
             "paragraphs": [
-              "Netwerkkosten op blockchains zoals het Sui Network worden door derden bepaald; Pelagis heeft hier geen controle over."
+              "Netwerkkosten voor transacties op blockchains zoals Sui Network worden bepaald door netwerken van derden; Pelagis heeft geen controle over deze kosten."
             ]
           }
         ]
       },
       "chain": {
-        "intro": "De volgende voorwaarden zijn specifiek van toepassing op het gebruik van Chain Browser.",
+        "intro": "De specifieke voorwaarden voor het gebruik van Chain Browser staan hieronder beschreven.",
         "sections": [
           {
             "heading": "Wallet-integratie",
             "paragraphs": [
-              "Privésleutels van uw ingebouwde wallet blijven op uw apparaat. Elke transactiehandtekening vereist uw goedkeuring."
+              "De privésleutels voor je in-browser wallet worden opgeslagen zonder je apparaat te verlaten. Verzoeken om transacties te ondertekenen worden elke keer ter goedkeuring aan je voorgelegd."
             ]
           },
           {
             "heading": "dApp-toegang",
             "paragraphs": [
-              "Gedecentraliseerde applicaties (dApps) worden door derden ontwikkeld; Pelagis is niet verantwoordelijk voor de inhoud of veiligheid ervan.",
-              "Het is uw verantwoordelijkheid om een dApp te beoordelen voordat u uw wallet verbindt."
+              "Gedecentraliseerde applicaties (dApps) worden ontwikkeld door derden; Pelagis is niet verantwoordelijk voor de inhoud, beveiliging of werking van deze applicaties.",
+              "Het is jouw verantwoordelijkheid om de inhoud van een dApp te beoordelen voordat je je wallet ermee verbindt."
             ]
           },
           {
             "heading": "Beveiligingswaarschuwingen",
             "paragraphs": [
-              "Wees alert op phishingpogingen op Web2- en Web3-sites. De browser biedt basisbescherming maar sluit niet alle risico's uit."
+              "Wees voorzichtig voor fraudepogingen die je op Web2- en Web3-sites kunt tegenkomen. De browser biedt basisbescherming, maar neemt niet alle risico's weg."
             ]
           }
         ]
       },
       "domains": {
-        "intro": "De volgende voorwaarden zijn specifiek van toepassing op de gedecentraliseerde domeinregistratieservice van Pelagis (.id, .pelagis).",
+        "intro": "De specifieke voorwaarden voor het gebruik van de gedecentraliseerde domeinregistratiedienst van Pelagis (.id, .pelagis) staan hieronder beschreven.",
         "sections": [
           {
             "heading": "Domeinregistratie",
             "paragraphs": [
-              "Domeinen worden geregistreerd op basis van wie het eerst komt, het eerst maalt. Bij gelijktijdige verzoeken beslist de blockchain-bevestiging.",
-              "Bij merkrechtclaims kan een geschillenprocedure worden gestart."
+              "Domeinen worden geregistreerd op basis van wie het eerst komt, het eerst maalt. Bij gelijktijdige aanvragen voor dezelfde naam is de blockchain-bevestiging doorslaggevend.",
+              "Voor registraties waarop merkinbreukclaims rusten, kan een geschillenbeslechtingsprocedure worden gestart."
             ]
           },
           {
             "heading": "Verlenging en vervaldatum",
             "paragraphs": [
-              "Niet-verlengde domeinen komen weer beschikbaar. Herinneringen bieden geen garantie van bezorging."
+              "Domeinen die aan het einde van de registratieperiode niet worden verlengd, komen weer beschikbaar. Vervaldatumherinneringen worden als meldingen verzonden, maar bezorging wordt niet gegarandeerd."
             ]
           },
           {
             "heading": "DNS en beheer",
             "paragraphs": [
-              "U bent verantwoordelijk voor de juistheid van toegevoegde DNS-records en de inhoud waarnaar ze verwijzen."
+              "Je bent verantwoordelijk voor de juistheid van de DNS-records die je aan je domein toevoegt en de inhoud waarnaar je verwijst."
             ]
           },
           {
             "heading": "Opschorting",
             "paragraphs": [
-              "Bij illegale activiteiten, phishing of inbreuk op rechten van anderen kan het domein worden opgeschort."
+              "Als illegale activiteiten, phishing of gebruik dat de rechten van anderen schendt wordt gedetecteerd, kan het betreffende domein worden opgeschort."
             ]
           }
         ]
       },
       "Simay": {
-        "intro": "De volgende voorwaarden zijn specifiek van toepassing op het gebruik van de Simay AI-assistent.",
+        "intro": "De specifieke voorwaarden voor het gebruik van de Simay AI-assistent staan hieronder beschreven.",
         "sections": [
           {
             "heading": "AI-uitvoer",
             "paragraphs": [
-              "Antwoorden van Simay zijn uitsluitend informatief en vormen geen professioneel juridisch, medisch of financieel advies.",
-              "AI-uitvoer kan onnauwkeurig zijn; controleer resultaten altijd vóór kritieke beslissingen."
+              "Antwoorden gegenereerd door Simay zijn uitsluitend bedoeld ter informatie; ze vormen geen professioneel juridisch, medisch of financieel advies.",
+              "AI-uitvoer kan onnauwkeurig of onvolledig zijn; het is jouw verantwoordelijkheid om de uitvoer te verifiëren voordat je kritieke beslissingen neemt."
             ]
           },
           {
             "heading": "Toegang tussen apps",
             "paragraphs": [
-              "Simay heeft alleen toegang tot andere apps binnen de grenzen waarvoor u expliciet toestemming hebt gegeven."
+              "Simay heeft alleen toegang tot andere applicaties voor zover je daar expliciet toestemming voor hebt gegeven. Toestemmingen kunnen op elk moment worden ingetrokken."
             ]
           },
           {
             "heading": "Gebruikslimieten",
             "paragraphs": [
-              "Het gebruik van de assistent voor illegale inhoud, intimidatie of misbruik van systeembronnen is verboden."
+              "Het is verboden de assistent te gebruiken om illegale inhoud te genereren, anderen lastig te vallen of systeembronnen te misbruiken."
             ]
           }
         ]
