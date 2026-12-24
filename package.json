@@ -12,7 +12,8 @@
     "lint": "eslint",
     "prepare": "is-ci || husky",
 
-    "build:robots": "node --env-file=.env .\\scripts\\generate-robots-txt.mjs"
+    "build:robots": "node --env-file=.env .\\scripts\\generate-robots-txt.mjs",
+    "build:webmanifest": "node --env-file=.env .\\scripts\\generate-webmanifest.mjs"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.15.1",

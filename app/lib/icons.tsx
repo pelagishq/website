@@ -45,6 +45,15 @@ export function Discord({className}: { className?: string }) {
   );
 }
 
+export function DevTo({className}: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 4.44h.69c.38 0 .66-.08.84-.23.18-.16.27-.46.27-.9v-2.18c0-.44-.09-.74-.27-.9zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.08.87-1.92.87H4.78V7.84h1.9c.83 0 1.47.29 1.9.87.44.58.66 1.43.66 2.55v1.49c0 1.12-.22 1.97-.68 2.55zm5.75-5.67h-2.55v1.69h1.56v1.29h-1.56v1.87h2.55v1.29h-3.85V7.84h3.85v1.79zm4.9 4.86c-.34.88-.83 1.32-1.46 1.32-.63 0-1.12-.44-1.46-1.32l-1.58-6.65h1.37l1.02 4.93c.16.75.26 1.24.29 1.48h.03c.03-.24.13-.73.29-1.48l1.02-4.93h1.36l-1.58 6.65z"/>
+    </svg>
+  );
+}
+
 export function Android({className}: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -100,7 +109,6 @@ export function socialAccountUrl(_type: string, url: string, _title: string, ico
       };
       break;
 
-
     case "linkedin":
       output = {
         icon: <Linkedin className={iconClass}/>,
@@ -133,6 +141,14 @@ export function socialAccountUrl(_type: string, url: string, _title: string, ico
       };
       break;
 
+    case "devto":
+      output = {
+        icon: <DevTo className={iconClass}/>,
+        label: _title + " of Dev.to",
+        url: "https://dev.to/" + url
+      };
+      break;
+
     default:
       output = {
         label: `Visit ${_title}'s profile on ${_type.charAt(0).toUpperCase() + _type.slice(1)}`,
@@ -140,4 +156,4 @@ export function socialAccountUrl(_type: string, url: string, _title: string, ico
       break;
   }
   return output;
-};
+}
