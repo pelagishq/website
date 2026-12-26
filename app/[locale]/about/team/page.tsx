@@ -16,10 +16,12 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
+let pageUrl: string;
+
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {locale} = await params;
   const t = await getTranslations({locale, namespace: "team"});
-  const pageUrl = getLangBaseUrl(locale) + "/about/team";
+  pageUrl = getLangBaseUrl(locale) + "/about/team";
 
   const languages = Object.fromEntries(
     i18n.locales.map((lang) => [lang, getLocalizedUrl(lang, "about/team")])
@@ -64,6 +66,7 @@ export default async function TeamPage() {
       "jobTitle": member.role,
       "identifier": member.handle,
       "alternateName": member.handle,
+      "url": `${pageUrl}/${member.handle}`,
       "worksFor": {
         "@type": "Organization",
         "@id": `${baseUrl}#organization`
@@ -104,22 +107,22 @@ export default async function TeamPage() {
                   <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
                     {teams.map((team) => (
                       <div key={team.handle}
-                           className="p-4 rounded-3xl bg-white/5 border border-white/10 hover:border-owt1/25 transition-all text-center">
-                        <h3 className="text-xl font-bold mb-2">{team.title}</h3>
-                        <small className="text-sm text-white">{team.role}</small>
-                        <div className="flex justify-center items-center gap-2 mt-3">
-                          {team.socialAccounts.map((socialAccount) => {
-                            const output = socialAccountUrl(socialAccount._type, socialAccount.url, team.title, "w-5 h-5");
-                            return (
-                              <a key={JSON.stringify(team.handle + socialAccount._type)} href={output?.url}
-                                 title={output.label}
-                                 aria-label={output.label} target="_blank" rel="noopener noreferrer"
-                                 className="min-h-[44px] min-w-[44px] w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#b8b8b8] hover:text-[#e8e8e8] hover:border-owt1/25 transition-all">
-                                {output?.icon}
-                              </a>
-                            );
-                          })}
-                        </div>
+                          className="p-4 rounded-3xl bg-white/5 border border-white/10 hover:border-owt1/25 transition-all text-center">
+                          <h3 className="text-xl font-bold mb-2">{team.title}</h3>
+                          <small className="text-sm text-white">{team.role} | <a className="text-owt1" href={pageUrl + "/" + team.handle}>Profile</a></small>
+                          <div className="flex justify-center items-center gap-2 mt-3">
+                            {team.socialAccounts.map((socialAccount) => {
+                              const output = socialAccountUrl(socialAccount._type, socialAccount.url, team.title, "w-5 h-5 " + (socialAccount._type == "crunchbase_person" ? "bg-white rounded-sm p-0.5" : ""));
+                              return (
+                                <a key={JSON.stringify(team.handle + socialAccount._type)} href={output?.url}
+                                   title={output.label}
+                                   aria-label={output.label} target="_blank" rel="noopener noreferrer"
+                                   className="min-h-[44px] min-w-[44px] w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#b8b8b8] hover:text-[#e8e8e8] hover:border-owt1/25 transition-all">
+                                  {output?.icon}
+                                </a>
+                              );
+                            })}
+                          </div>
                       </div>
                     ))}
                   </div>

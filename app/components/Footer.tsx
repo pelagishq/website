@@ -53,6 +53,16 @@ export default function Footer() {
                 <Icons.Linkedin className="w-5 h-5" />
               </Link>
               <Link
+                href="https://x.com/pelagishq"
+                aria-label={t("pelagisOn", { platform: "X (Twitter)" })}
+                title={t('pelagisOn', { platform: 'X (Twitter)' })}
+                rel="me noopener noreferrer"
+                target="_blank"
+                className="min-h-[44px] min-w-[44px] w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#b8b8b8] hover:text-[#e8e8e8] hover:border-[var(--accent-cyan)]/30 transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-[var(--accent-cyan)] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a]"
+              >
+                <Icons.Twitter className="w-5 h-5" />
+              </Link>
+              <Link
                 href="https://dev.to/pelagishq"
                 aria-label={t("pelagisOn", { platform: "Dev.to" })}
                 title={t('pelagisOn', { platform: 'Dev.to' })}
@@ -61,6 +71,16 @@ export default function Footer() {
                 className="min-h-[44px] min-w-[44px] w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#b8b8b8] hover:text-[#e8e8e8] hover:border-[var(--accent-cyan)]/30 transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-[var(--accent-cyan)] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a]"
               >
                 <Icons.DevTo className="w-5 h-5" />
+              </Link>
+              <Link
+                href="https://www.crunchbase.com/organization/pelagis-769d"
+                aria-label={t("pelagisOn", { platform: "Crunchbase" })}
+                title={t('pelagisOn', { platform: 'Crunchbase' })}
+                rel="me noopener noreferrer"
+                target="_blank"
+                className="min-h-[44px] min-w-[44px] w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#b8b8b8] hover:text-[#e8e8e8] hover:border-[var(--accent-cyan)]/30 transition-all focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-[var(--accent-cyan)] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a]"
+              >
+                <Icons.Crunchbase className="w-5 h-5 bg-white rounded-sm p-0.5" />
               </Link>
             </nav>
           </div>

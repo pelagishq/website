@@ -8,5 +8,6 @@ export interface TeamDetail {
   title: string,
   roleKey: string,
   avatar?: string,
+  email?: string,
   socialAccounts: SocialAccount[];
 }

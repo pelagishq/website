@@ -106,6 +106,7 @@ const teams: TeamDetail[] = [
     handle: 'mehmetalidsy',
     title: 'Mehmet Ali Durusoy',
     roleKey: 'ceo_dev',
+    email: "mehmetali@pelagishq.com",
     socialAccounts: [
       {_type: "twitter", url: "mehmetalidsy"},
       {_type: "linkedin", url: "mehmetalidsy"},
